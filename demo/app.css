@@ -316,3 +316,14 @@ a.primary.btn { display: inline-flex; align-items: center; gap: 6px; text-decora
 .past .pfold .pffile button { padding: 2px 4px; min-height: 0; }
 .past .pitem:has(.pmove) { grid-template-columns: 1fr auto auto auto; }
 .fold-badge { align-self: flex-start; justify-self: start; width: auto; max-width: 100%; }
+
+/* ---------- graphs in answers (plot.js) ---------- */
+.zz-plot { margin: 10px 0; padding: 10px 12px 12px; border: 1px solid rgba(127, 127, 160, .28); border-radius: 14px; background: rgba(127, 127, 160, .06); max-width: 680px; }
+.zz-plot figcaption { font-weight: 600; font-size: .92rem; margin: 0 0 6px; }
+.zz-plot svg { display: block; width: 100%; height: auto; }
+.zz-plot svg text { font-size: 12px; fill: currentColor; opacity: .75; }
+.zz-plot svg .g { stroke: rgba(127, 127, 160, .25); stroke-width: 1; }
+.zz-plot svg .ax { stroke: rgba(127, 127, 160, .75); stroke-width: 1.4; }
+.zz-plot-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: max(12px, .82rem); opacity: .85; }
+.zz-plot-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.zz-plot-note { margin: 6px 0 0; font-size: max(12px, .82rem); opacity: .7; }

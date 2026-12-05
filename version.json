@@ -1,15 +1,15 @@
 {
- "version": "2.0.23",
- "notes": "ZBZAI 2.0.23: learns every lesson of the ZyeemZia courses and language sites for offline answers; holds a much bigger library. Everything you taught is kept.",
+ "version": "2.0.24",
+ "notes": "ZBZAI 2.0.24: draws graphs, charts and 3D surfaces in answers; built-in knowledge of mathematics, physics, chemistry, tactics, politics, business and sports. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "5b03d67b4c33f657f04c0d7e0f6a6478abb8cf83a60639cf1ffabf2dfe70fe58",
- "size_zbzai": 1681416,
+ "sha256_zbzai": "99bf685aad530366764f77c66bfeb04b0b4fd3354156643ba9755d928d6b45fe",
+ "size_zbzai": 1702938,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "6d33df9f35a1c301ed72cfb63e28a7414d0e68f344028282daad6d6a13633195",
+ "sha256_zbzai_portable": "4e1592fe6d3deb49ddd8433ef1ebad944b25dc6607f1254ab2d8c2aaf9649c76",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "0048418ec2a0eb8ebaba2935d4e2a2e90971190527aa76c09f0c8701c741e6c5",
- "size": 1681794,
+ "sha256": "e234be1ddbaabd09cdcadb8419acb2aa02484c91ec0cb5fb203731bde5240340",
+ "size": 1703292,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "651d77f5be9a2907991c7c32a74e2582195ba5c9446c872456952d14bb470015",
+ "sha256_portable": "5afaaf269c65f5656de84ba30fd838ba4212dbb992c5d0d12874c64760e2021f",
  "copyright": "Copyright © ZyeemZia"
 }
