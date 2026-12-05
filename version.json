@@ -1,15 +1,15 @@
 {
- "version": "2.0.21",
- "notes": "ZBZAI 2.0.21: folders for your chats, with their own instructions and files; more free AI services, including NVIDIA Nemotron, and any service by its link; easier-to-read small text. Everything you taught is kept.",
+ "version": "2.0.22",
+ "notes": "ZBZAI 2.0.22: knows all 2,651 BD military abbreviations, even offline; sharper pictures with the newest free image model. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "d9e9d757eda511b452d886058e91a1735bd95c6b771fb0f1a092ed4e72507171",
- "size_zbzai": 1612186,
+ "sha256_zbzai": "2b48ea71e7ce7074da47716ed15df6bc96b05ca11289edfd2e97ddeeb8d55a35",
+ "size_zbzai": 1680422,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "0f4573339c84613b20cf8e5ec5a65eb84494d632fe3aa5a31cb6e2dcf41e027d",
+ "sha256_zbzai_portable": "f97b4d1d93779e808fac1f9526c93b19f1cadca42b5ba9873b5f756928e5cf1a",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "c747deaa86ef3bb30ab13a16eb1e325235ab0ececea15c87476c03de824cfb99",
- "size": 1612572,
+ "sha256": "4e956697cc281ac03cc1c61341aac0396a93593bd3b98d267ff576f3e4ae0d1d",
+ "size": 1680800,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "07786c5dca40a56be95146482e8a1544e0ed3e7295a3f42d7221c4fa936d6cbb",
+ "sha256_portable": "e305e326e8859f52784f433923c04085b36d5c4de0aa88e4eea447c7f5a8a897",
  "copyright": "Copyright © ZyeemZia"
 }
