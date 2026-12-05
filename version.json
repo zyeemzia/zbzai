@@ -1,15 +1,15 @@
 {
- "version": "2.0.22",
- "notes": "ZBZAI 2.0.22: knows all 2,651 BD military abbreviations, even offline; sharper pictures with the newest free image model. Everything you taught is kept.",
+ "version": "2.0.23",
+ "notes": "ZBZAI 2.0.23: learns every lesson of the ZyeemZia courses and language sites for offline answers; holds a much bigger library. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "2b48ea71e7ce7074da47716ed15df6bc96b05ca11289edfd2e97ddeeb8d55a35",
- "size_zbzai": 1680422,
+ "sha256_zbzai": "5b03d67b4c33f657f04c0d7e0f6a6478abb8cf83a60639cf1ffabf2dfe70fe58",
+ "size_zbzai": 1681416,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "f97b4d1d93779e808fac1f9526c93b19f1cadca42b5ba9873b5f756928e5cf1a",
+ "sha256_zbzai_portable": "6d33df9f35a1c301ed72cfb63e28a7414d0e68f344028282daad6d6a13633195",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "4e956697cc281ac03cc1c61341aac0396a93593bd3b98d267ff576f3e4ae0d1d",
- "size": 1680800,
+ "sha256": "0048418ec2a0eb8ebaba2935d4e2a2e90971190527aa76c09f0c8701c741e6c5",
+ "size": 1681794,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "e305e326e8859f52784f433923c04085b36d5c4de0aa88e4eea447c7f5a8a897",
+ "sha256_portable": "651d77f5be9a2907991c7c32a74e2582195ba5c9446c872456952d14bb470015",
  "copyright": "Copyright © ZyeemZia"
 }
