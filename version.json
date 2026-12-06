@@ -1,15 +1,15 @@
 {
- "version": "2.0.24",
- "notes": "ZBZAI 2.0.24: draws graphs, charts and 3D surfaces in answers; built-in knowledge of mathematics, physics, chemistry, tactics, politics, business and sports. Everything you taught is kept.",
+ "version": "2.0.25",
+ "notes": "ZBZAI 2.0.25: reminders and scheduled updates (\"remind me at 1900...\", \"every hour give me an update on...\"), online models that keep themselves up to date, and field camp network knowledge. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "99bf685aad530366764f77c66bfeb04b0b4fd3354156643ba9755d928d6b45fe",
- "size_zbzai": 1702938,
+ "sha256_zbzai": "c618495d1dcecbbd8f879af25baec941e28f56b977e53b814ead5f01a883ad73",
+ "size_zbzai": 1758075,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "4e1592fe6d3deb49ddd8433ef1ebad944b25dc6607f1254ab2d8c2aaf9649c76",
+ "sha256_zbzai_portable": "62db1b387554ed565e14c8ad0ddf505ec569b445312690ab74da759d43e575e5",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "e234be1ddbaabd09cdcadb8419acb2aa02484c91ec0cb5fb203731bde5240340",
- "size": 1703292,
+ "sha256": "28b8375a122540466874a39d248ce95459032630097c244ed587c349a36ef9ee",
+ "size": 1758425,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "5afaaf269c65f5656de84ba30fd838ba4212dbb992c5d0d12874c64760e2021f",
+ "sha256_portable": "3391d8ee51c11a7311447f2a306fd44a3e19f260b3882cdc35ce11030b90f09e",
  "copyright": "Copyright © ZyeemZia"
 }
