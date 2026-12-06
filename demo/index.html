@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#070a17">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ZBZAI"><meta name="application-name" content="ZBZAI">
-<link rel="stylesheet" href="app.css?v=a37320290c">
+<link rel="stylesheet" href="app.css?v=b4f03b7252">
 <link rel="stylesheet" href="icons.css?v=ecd94c9d37">
 </head>
 <body>
@@ -75,6 +75,7 @@
       <button type="button" data-st="img" aria-pressed="false"><i class="gi gi-image" aria-hidden="true"></i>Pictures</button>
       <button type="button" data-st="song" aria-pressed="false"><i class="gi gi-music" aria-hidden="true"></i>Songs</button>
       <button type="button" data-st="video" aria-pressed="false"><i class="gi gi-video" aria-hidden="true"></i>Video</button>
+      <button type="button" data-st="write" aria-pressed="false"><i class="gi gi-doc" aria-hidden="true"></i>Writing</button>
     </div>
     <div class="st-pane" id="st-doc">
       <div class="cols">
@@ -121,6 +122,36 @@
           <h2>Gallery <small>shared on this network</small></h2>
           <div class="gallery" id="iGallery"></div>
         </div>
+      </div>
+    </div>
+    <div class="st-pane" id="st-write" hidden>
+      <div class="seg" role="tablist" aria-label="Writing"><button type="button" data-wt="check" aria-pressed="true"><i class="gi gi-check" aria-hidden="true"></i>Check and improve</button><button type="button" data-wt="paper" aria-pressed="false"><i class="gi gi-doc" aria-hidden="true"></i>Papers and essays</button></div>
+      <div class="card" id="wCheck">
+        <h2>Check and improve</h2>
+        <label>Your text <span class="muted small" id="wCount"></span><textarea id="wText" rows="10" spellcheck="false" placeholder="Paste or write in Bangla, English or French"></textarea></label>
+        <div class="row">
+          <select id="wLang" aria-label="Language"><option value="auto">Language: detect</option><option value="en">English (US)</option><option value="en-GB">English (UK)</option><option value="fr">French</option><option value="bn">Bangla</option></select>
+          <button type="button" class="primary" id="wGram"><i class="gi gi-spark" aria-hidden="true"></i>Check grammar</button>
+          <select id="wTone" aria-label="Tone"><option value="clear and correct">Tone: clear</option><option value="formal and professional">Formal</option><option value="academic">Academic</option><option value="simple and easy to read">Simple</option><option value="friendly">Friendly</option><option value="concise">Shorter</option></select>
+          <button type="button" class="ghost" id="wPolish">Rewrite</button><button type="button" class="ghost" id="wPlag">Plagiarism</button><button type="button" class="ghost" id="wAi">AI check</button>
+        </div>
+        <p class="muted small" id="wMsg" role="status"></p>
+        <div id="wOut"></div>
+      </div>
+      <div class="card" id="wPaper" hidden>
+        <h2>Papers and essays</h2>
+        <label>Topic or title<textarea id="pTopic" rows="2" placeholder="e.g. Tactical data links for battalion-level networks"></textarea></label>
+        <div class="row">
+          <label>Kind <select id="pKind"><option>research paper</option><option>review article</option><option>journal article</option><option>essay</option><option>thesis chapter</option><option>report</option><option>magazine article</option></select></label>
+          <label>Format <select id="pStyle"></select></label>
+          <label>Words <input id="pWords" type="number" min="800" max="10000" step="500" value="3000"></label>
+          <label>Language <select id="pLang"><option>English</option><option>Bangla</option><option>French</option></select></label>
+        </div>
+        <div class="row"><button type="button" class="primary" id="pGo"><i class="gi gi-spark" aria-hidden="true"></i>Write</button><button type="button" class="ghost" id="pStop" hidden>Stop</button></div>
+        <p class="muted small" id="pMsg" role="status"></p>
+        <div class="w-doc" id="pOut" hidden></div>
+        <div class="row" id="pSave" hidden><button type="button" class="ghost" id="pExport"><i class="gi gi-download" aria-hidden="true"></i>Save as Word, PDF…</button><button type="button" class="ghost" id="pCopy">Copy</button><button type="button" class="ghost" id="pCheck">Check it</button></div>
+        <p class="muted small">Citations come only from real sources found on the web and from your knowledge vault. Always check facts and references before you submit.</p>
       </div>
     </div>
     <div class="st-pane" id="st-video" hidden>
@@ -336,6 +367,10 @@
       </label>
       <label>Local model (Ollama) <input id="sModel" placeholder="empty = first installed model"></label>
       <label>Ollama address <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
+      <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
+        <div class="row"><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download the best model for this computer</button><span class="muted small" id="sLocalPullMsg"></span></div>
+        <p class="muted small">Works with any free local AI server: Ollama, LM Studio, llama.cpp, Jan, vLLM or NVIDIA NIM, found by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
+        <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
         <p class="muted small">Not needed: ZBZAI is free with its local model and ZyeemZia AI online. Each service bills or limits your own key; Gemini and Groq have free tiers. Keys stay on the ZBZAI computer. Paste a key, pick that brain above and save; a brain with a key also answers when the chosen one cannot. Type a dash (-) to remove a saved key.</p>
         <div id="sProv" class="prov"></div>
@@ -394,11 +429,12 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="seed.js?v=ca7a4c5189"></script>
+<script src="seed.js?v=94436cd77d"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=e4945bd8d8"></script>
+<script src="app.js?v=7b82a2627c"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
+<script src="writing.js?v=e0530e7dc9"></script>
 <script src="coworkers.js?v=755f62e48c"></script>
 <script>/* ZyeemZia house style: justified writing. Paragraphs and list text that read left-aligned are justified; centred text, headings, buttons and columns too narrow to justify cleanly stay as they are. Copyright © ZyeemZia */(function(){var S='p,li,dd,blockquote';function j(r){if(!r||!r.querySelectorAll)return;var L=r.querySelectorAll(S);for(var i=0;i<L.length;i++){var e=L[i];if(e.getAttribute('data-zj'))continue;e.setAttribute('data-zj','1');var a=getComputedStyle(e).textAlign;if(a==='start'||a==='left'||a==='-webkit-auto'){var w=e.clientWidth;if(!w||w>=280)e.style.textAlign='justify'}}}function go(){j(document);if(!window.MutationObserver)return;new MutationObserver(function(m){for(var i=0;i<m.length;i++){var N=m[i].addedNodes;for(var k=0;k<N.length;k++){var n=N[k];if(n.nodeType===1)j(n.matches&&n.matches(S)?n.parentNode:n)}}}).observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
 </body>

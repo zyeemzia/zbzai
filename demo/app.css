@@ -369,3 +369,13 @@ a.primary.btn { display: inline-flex; align-items: center; gap: 6px; text-decora
   .zz-lbtn { bottom: auto; top: 64px; left: 8px; width: 36px; height: 36px; }
   body.zz-ropen .zz-lbtn { display: none; }
 }
+
+/* writing studio */
+.w-iss { list-style: none; padding: 0; display: grid; gap: 8px; }
+.w-iss li { padding: 8px 10px; border: 1px solid var(--line, #3a3f5c); border-radius: 10px; }
+.w-iss s { color: #e8a0a0; margin-right: 6px; }
+.w-fix { border: 0; border-radius: 6px; padding: 2px 8px; background: #2f7d4f; color: #fff; cursor: pointer; margin: 2px; }
+.w-doc { white-space: pre-wrap; max-height: 60vh; overflow: auto; padding: 12px; border: 1px solid var(--line, #3a3f5c); border-radius: 10px; margin-top: 8px; }
+.w-meter b { font-size: 1.5rem; margin-right: 6px; }
+.w-bar { height: 8px; background: rgba(127,127,127,.2); border-radius: 4px; }
+.w-bar i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #6fcf97, #f2c94c, #eb5757); }
