@@ -327,3 +327,45 @@ a.primary.btn { display: inline-flex; align-items: center; gap: 6px; text-decora
 .zz-plot-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: max(12px, .82rem); opacity: .85; }
 .zz-plot-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
 .zz-plot-note { margin: 6px 0 0; font-size: max(12px, .82rem); opacity: .7; }
+.zz-plot svg { display: block; width: 100%; height: auto; }
+.zz-plot svg text { font-size: 12px; fill: currentColor; opacity: .75; }
+.zz-plot svg .g { stroke: rgba(127, 127, 160, .25); stroke-width: 1; }
+.zz-plot svg .ax { stroke: rgba(127, 127, 160, .75); stroke-width: 1.4; }
+.zz-plot-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: max(12px, .82rem); opacity: .85; }
+.zz-plot-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.zz-plot-note { margin: 6px 0 0; font-size: max(12px, .82rem); opacity: .7; }
+
+/* ---------- panels (panels.js): chats on the left, canvas on the right ---------- */
+.zz-lbtn { position: fixed; left: 10px; bottom: 14px; z-index: 40; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; border: 1px solid var(--line, #8884); background: var(--panel, var(--bg, #fff)); color: var(--accent, #7c5cff); cursor: pointer; box-shadow: 0 4px 14px rgb(0 0 0 / .18); }
+.zz-left { position: fixed; top: 0; left: 0; bottom: 0; z-index: 45; width: 280px; display: flex; flex-direction: column; gap: 8px; padding: 12px; background: var(--panel, var(--bg, #fff)); border-right: 1px solid var(--line, #8884); }
+.zz-left[hidden], .zz-canvas[hidden], .zz-back[hidden] { display: none; }
+.zz-lhead, .zz-chead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.zz-x { width: 34px; height: 34px; display: inline-grid; place-items: center; border-radius: 9px; border: 1px solid var(--line, #8884); background: transparent; color: inherit; cursor: pointer; }
+.zz-newc, .zz-more { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px; border-radius: 10px; border: 1px solid var(--line, #8884); background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.zz-more { font-size: .85em; opacity: .8; }
+.zz-ls { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line, #8884); background: transparent; color: inherit; font: inherit; }
+.zz-ll { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
+.zz-ll h4 { margin: 10px 4px 4px; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; opacity: .6; }
+.zz-li { text-align: left; padding: 8px 10px; border-radius: 9px; border: 0; background: transparent; color: inherit; font: inherit; font-size: .92em; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.zz-li:hover, .zz-li.on { background: color-mix(in srgb, var(--accent, #7c5cff) 14%, transparent); }
+.zz-empty { opacity: .7; font-size: .9em; padding: 6px; }
+.zz-back { position: fixed; inset: 0; z-index: 44; background: rgb(0 0 0 / .45); }
+.zz-canvas { position: fixed; top: 0; right: 0; bottom: 0; z-index: 46; width: min(46vw, 680px); display: flex; flex-direction: column; background: var(--panel, var(--bg, #fff)); border-left: 1px solid var(--line, #8884); }
+.zz-chead { padding: 10px 12px; border-bottom: 1px solid var(--line, #8884); }
+.zz-ct { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.zz-cbody { flex: 1; overflow: auto; padding: 14px; }
+.zz-cbody svg { width: 100%; height: auto; }
+.zz-plot, .zcode { position: relative; }
+.zz-exp { position: absolute; top: 8px; right: 8px; z-index: 2; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; border: 1px solid var(--line, #8884); background: var(--panel, var(--bg, #fff)); color: var(--accent, #7c5cff); cursor: pointer; opacity: .8; }
+.zcode > .zz-exp { top: 44px; }
+@media (min-width: 1100px) {
+  body.zz-lopen { padding-left: 280px; }
+  body.zz-lopen .zz-lbtn { left: 290px; }
+  body.zz-ropen { padding-right: min(46vw, 680px); }
+}
+@media (max-width: 1099.98px) {
+  .zz-left { width: min(300px, 86vw); box-shadow: 20px 0 40px -20px rgb(0 0 0 / .5); }
+  .zz-canvas { left: 0; width: auto; border-left: 0; }
+  .zz-lbtn { bottom: auto; top: 64px; left: 8px; width: 36px; height: 36px; }
+  body.zz-ropen .zz-lbtn { display: none; }
+}

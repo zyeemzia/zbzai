@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#070a17">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ZBZAI"><meta name="application-name" content="ZBZAI">
-<link rel="stylesheet" href="app.css?v=ee930c6664">
+<link rel="stylesheet" href="app.css?v=a37320290c">
 <link rel="stylesheet" href="icons.css?v=ecd94c9d37">
 </head>
 <body>
@@ -365,6 +365,10 @@
       <p class="muted">One file holds everything: knowledge, conversations, settings, your formats and pictures. ZBZAI also makes an automatic backup every day and keeps the last 7. Needs the admin PIN above.</p>
       <div class="row"><button class="primary" type="button" id="bMake"><i class="gi gi-download" aria-hidden="true"></i>Back up now</button><label class="file"><i class="gi gi-up" aria-hidden="true"></i>Restore from a file<input type="file" id="bFile" accept=".zip"></label><button type="button" class="ghost" id="bList"><i class="gi gi-refresh" aria-hidden="true"></i>Show backups</button></div>
       <ul class="docs" id="bItems"></ul>
+      <h3 style="margin:16px 0 4px">Merge other backups into the vault</h3>
+      <p class="muted small">Add the knowledge from another person's or organisation's ZBZAI or BDMAI backup beside yours. Nothing of yours is replaced, documents already known are skipped, their chats and settings are never read, and each merged pack can be removed again.</p>
+      <div class="row"><label class="file"><i class="gi gi-up" aria-hidden="true"></i>Merge a backup<input type="file" id="mFile" accept=".zip" multiple></label><button type="button" class="ghost" id="mList"><i class="gi gi-refresh" aria-hidden="true"></i>Show merged packs</button></div>
+      <ul class="docs" id="mItems"></ul>
       <details class="adv"><summary>Reset options</summary>
         <p class="muted small">A safety backup is always made first, so every reset can be undone with Restore.</p>
         <div class="row">
@@ -390,9 +394,10 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="seed.js?v=00e9a22996"></script>
+<script src="seed.js?v=ca7a4c5189"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=3b58c773e0"></script>
+<script src="app.js?v=e4945bd8d8"></script>
+<script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
 <script src="coworkers.js?v=755f62e48c"></script>
 <script>/* ZyeemZia house style: justified writing. Paragraphs and list text that read left-aligned are justified; centred text, headings, buttons and columns too narrow to justify cleanly stay as they are. Copyright © ZyeemZia */(function(){var S='p,li,dd,blockquote';function j(r){if(!r||!r.querySelectorAll)return;var L=r.querySelectorAll(S);for(var i=0;i<L.length;i++){var e=L[i];if(e.getAttribute('data-zj'))continue;e.setAttribute('data-zj','1');var a=getComputedStyle(e).textAlign;if(a==='start'||a==='left'||a==='-webkit-auto'){var w=e.clientWidth;if(!w||w>=280)e.style.textAlign='justify'}}}function go(){j(document);if(!window.MutationObserver)return;new MutationObserver(function(m){for(var i=0;i<m.length;i++){var N=m[i].addedNodes;for(var k=0;k<N.length;k++){var n=N[k];if(n.nodeType===1)j(n.matches&&n.matches(S)?n.parentNode:n)}}}).observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>

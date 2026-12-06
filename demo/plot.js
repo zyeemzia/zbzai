@@ -178,14 +178,219 @@
     return wrap(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}">${g}</svg>`, title, note);
   }
 
+
+  /* ---------- sports layouts (```field blocks): official sizes, drawn to scale ---------- */
+  const DEG = Math.PI / 180;
+  const SPORTS = {
+    football: { re: /football|soccer|futsal/, title: 'Football pitch (FIFA recommended 105 × 68 m)', ground: '#2e7d32',
+      note: 'Pitch 90–120 m × 45–90 m (internationals 100–110 × 64–75 m). Goal 7.32 × 2.44 m. Penalty area 16.5 m deep, 40.32 m wide; goal area 5.5 m; penalty mark 11 m; centre circle and penalty arc 9.15 m; corner arc 1 m.',
+      draw(g) {
+        g.r(0, 0, 105, 68); g.l(52.5, 0, 52.5, 68); g.c(52.5, 34, 9.15); g.d(52.5, 34);
+        for (const [x, s] of [[0, 1], [105, -1]]) {
+          g.r(s > 0 ? 0 : 105 - 16.5, 34 - 20.16, 16.5, 40.32); g.r(s > 0 ? 0 : 105 - 5.5, 34 - 9.16, 5.5, 18.32);
+          g.d(x + s * 11, 34); g.a(x + s * 11, 34, 9.15, s > 0 ? -53.13 : 126.87, s > 0 ? 53.13 : 233.13);
+          g.r(s > 0 ? -2 : 105, 34 - 3.66, 2, 7.32, { fill: 'rgba(255,255,255,.25)' });
+        }
+        g.a(0, 0, 1, 0, 90); g.a(105, 0, 1, 90, 180); g.a(105, 68, 1, 180, 270); g.a(0, 68, 1, 270, 360);
+        g.m(0, 68, 105, 68, '105 m', 5); g.m(105, 68, 105, 0, '68 m', 5);
+        g.m(0, 13.84, 16.5, 13.84, '16.5 m', 0); g.t(11, 31.5, '11 m'); g.t(52.5, 23.5, 'r 9.15 m');
+        return [-4, -3, 113, 76];
+      } },
+    cricketpitch: { re: /cricket\s*(pitch|wicket|crease)|pitch\s*(of\s*)?cricket|crease/, title: 'Cricket pitch and creases', ground: '#5d7f3a',
+      note: '22 yards (20.12 m) between the stumps; pitch 10 ft (3.05 m) wide. Popping crease 4 ft (1.22 m) in front of the bowling crease; return creases 4 ft 4 in (1.32 m) either side of the middle stump. Stumps 28 in (71.1 cm) high, wicket 9 in (22.86 cm) wide.',
+      draw(g) {
+        g.r(0, 0, 22.56, 3.05, { fill: '#c9b27c' });
+        for (const [bx, px] of [[1.22, 2.44], [21.34, 20.12]]) {
+          g.l(bx, 1.525 - 1.32, bx, 1.525 + 1.32); g.l(px, 1.525 - 1.83, px, 1.525 + 1.83);
+          for (const dy of [-0.1143, 0, 0.1143]) g.d(bx, 1.525 + dy, { dark: 1 });
+        }
+        for (const y of [1.525 - 1.32, 1.525 + 1.32]) { g.l(0, y, 2.44, y); g.l(20.12, y, 22.56, y); }
+        g.m(1.22, 3.05, 21.34, 3.05, '20.12 m (22 yd) stump to stump', 1.6); g.m(22.56, 0, 22.56, 3.05, '3.05 m', -0.9);
+        g.m(1.22, -0.35, 2.44, -0.35, '1.22 m', 0); g.t(1.22, -1.4, 'bowling crease', { small: 1 }); g.t(2.9, -1.4, 'popping crease', { small: 1, a: 'start' });
+        return [-0.6, -2.3, 24.2, 5.6];
+      } },
+    cricket: { re: /cricket/, title: 'Cricket field (men\'s international limits)', ground: '#2e7d32',
+      note: 'Boundary at least 65 yd (59.43 m) and at most 90 yd (82.29 m) from the centre of the pitch (drawn at 70 m). Fielding circle 30 yd (27.43 m) from each middle stump. Pitch 22 yd (20.12 m) between the stumps, 3.05 m wide.',
+      draw(g) {
+        g.c(75, 75, 70); g.c(75, 75, 82.29, { dash: 1 }); g.c(75, 75, 59.43, { dash: 1 });
+        g.a(75, 64.94, 27.43, 180, 360); g.a(75, 85.06, 27.43, 0, 180); g.l(47.57, 64.94, 47.57, 85.06); g.l(102.43, 64.94, 102.43, 85.06);
+        g.r(73.475, 63.72, 3.05, 22.56, { fill: '#c9b27c' });
+        g.m(75, 75, 145, 75, 'boundary 59.4–82.3 m', 0); g.t(75, 33, '30-yard circle (27.43 m)'); g.t(75, 2, 'outer dashed: 90 yd max · inner dashed: 65 yd min', { small: 1 });
+        return [-9, -9, 159, 159];
+      } },
+    hockey: { re: /hockey/, title: 'Field hockey pitch (91.4 × 55 m)', ground: '#1f6fb2',
+      note: '91.4 × 55 m (100 × 60 yd). Goal 3.66 m wide, 2.14 m high. Shooting circle 14.63 m (16 yd) from the goal posts; penalty spot 6.4 m; 23 m lines.',
+      draw(g) {
+        g.r(0, 0, 91.4, 55); g.l(45.7, 0, 45.7, 55); g.l(22.9, 0, 22.9, 55); g.l(68.5, 0, 68.5, 55);
+        g.a(0, 25.67, 14.63, 270, 360); g.a(0, 29.33, 14.63, 0, 90); g.l(14.63, 25.67, 14.63, 29.33); g.d(6.4, 27.5);
+        g.a(91.4, 25.67, 14.63, 180, 270); g.a(91.4, 29.33, 14.63, 90, 180); g.l(76.77, 25.67, 76.77, 29.33); g.d(85, 27.5);
+        g.r(-1.2, 25.67, 1.2, 3.66, { fill: 'rgba(255,255,255,.25)' }); g.r(91.4, 25.67, 1.2, 3.66, { fill: 'rgba(255,255,255,.25)' });
+        g.m(0, 55, 91.4, 55, '91.4 m', 4); g.m(91.4, 55, 91.4, 0, '55 m', 4); g.t(22.9, -1.2, '23 m line', { small: 1 }); g.t(14, 10, 'circle 14.63 m', { small: 1 });
+        return [-3, -3, 95, 62];
+      } },
+    rugby: { re: /rugby/, title: 'Rugby union pitch (maximum size)', ground: '#2e7d32',
+      note: 'Up to 100 m between the try lines and up to 70 m wide; in-goal 6–22 m deep (drawn 10 m). Posts 5.6 m apart, crossbar 3 m high. Lines at 22 m and 10 m from halfway.',
+      draw(g) {
+        g.r(0, 0, 120, 70); g.l(10, 0, 10, 70); g.l(110, 0, 110, 70); g.l(60, 0, 60, 70); g.l(32, 0, 32, 70); g.l(88, 0, 88, 70);
+        g.l(50, 0, 50, 70, { dash: 1 }); g.l(70, 0, 70, 70, { dash: 1 }); g.l(0, 5, 120, 5, { dash: 1 }); g.l(0, 65, 120, 65, { dash: 1 }); g.l(0, 15, 120, 15, { dash: 1 }); g.l(0, 55, 120, 55, { dash: 1 });
+        for (const x of [10, 110]) { g.d(x, 32.2); g.d(x, 37.8); }
+        g.m(10, 70, 110, 70, 'up to 100 m, try line to try line', 5); g.m(120, 70, 120, 0, 'up to 70 m', 5); g.t(5, -1.5, 'in-goal', { small: 1 }); g.t(32, -1.5, '22 m', { small: 1 }); g.t(60, -1.5, 'halfway', { small: 1 });
+        return [-3, -4, 124, 78];
+      } },
+    tennis: { re: /^(?!.*(table|ping)).*tennis/, title: 'Tennis court (23.77 × 10.97 m)', ground: '#3a6ea5',
+      note: '23.77 m (78 ft) long; 8.23 m (27 ft) wide for singles, 10.97 m (36 ft) for doubles. Service line 6.40 m (21 ft) from the net. Net 0.914 m high at the centre, 1.07 m at the posts.',
+      draw(g) {
+        g.r(0, 0, 23.77, 10.97); g.l(0, 1.37, 23.77, 1.37); g.l(0, 9.6, 23.77, 9.6);
+        g.l(5.485, 1.37, 5.485, 9.6); g.l(18.285, 1.37, 18.285, 9.6); g.l(5.485, 5.485, 18.285, 5.485);
+        g.l(0, 5.485, 0.2, 5.485); g.l(23.57, 5.485, 23.77, 5.485); g.l(11.885, -0.914, 11.885, 11.884, { w: 3 });
+        g.m(0, 10.97, 23.77, 10.97, '23.77 m', 1.6); g.m(23.77, 10.97, 23.77, 0, '10.97 m doubles', 1.6); g.m(0, 1.37, 0, 9.6, '8.23 m singles', 1.4);
+        g.m(5.485, 3, 11.885, 3, '6.40 m', 0); g.t(11.885, -1.4, 'net 0.914 m centre / 1.07 m posts', { small: 1 });
+        return [-2.6, -2.4, 26.4, 14];
+      } },
+    badminton: { re: /badminton|shuttle/, title: 'Badminton court (13.4 × 6.1 m)', ground: '#2a7a5a',
+      note: '13.4 m long; 6.1 m wide for doubles, 5.18 m for singles. Short service line 1.98 m from the net; doubles long service line 0.76 m inside the back line. Net 1.55 m at the posts, 1.524 m at the centre.',
+      draw(g) {
+        g.r(0, 0, 13.4, 6.1); g.l(0, 0.46, 13.4, 0.46); g.l(0, 5.64, 13.4, 5.64); g.l(6.7, -0.3, 6.7, 6.4, { w: 3 });
+        g.l(4.72, 0, 4.72, 6.1); g.l(8.68, 0, 8.68, 6.1); g.l(0.76, 0, 0.76, 6.1); g.l(12.64, 0, 12.64, 6.1);
+        g.l(0, 3.05, 4.72, 3.05); g.l(8.68, 3.05, 13.4, 3.05);
+        g.m(0, 6.1, 13.4, 6.1, '13.4 m', 0.9); g.m(13.4, 6.1, 13.4, 0, '6.1 m doubles', 0.9); g.m(4.72, 1.5, 6.7, 1.5, '1.98 m', 0); g.t(6.7, -0.75, 'net', { small: 1 });
+        return [-1, -1.3, 15, 7.9];
+      } },
+    tabletennis: { re: /table\s*tennis|ping\s*pong/, title: 'Table tennis table (2.74 × 1.525 m)', ground: '#1d4f8a',
+      note: 'Table 2.74 m × 1.525 m, 76 cm high. Net 15.25 cm high. Ball 40 mm, 2.7 g. Games to 11 points, win by 2.',
+      draw(g) {
+        g.r(0, 0, 2.74, 1.525, { fill: '#0f5a9e' }); g.l(0, 0.7625, 2.74, 0.7625, { thin: 1 }); g.l(1.37, -0.15, 1.37, 1.675, { w: 3 });
+        g.m(0, 1.525, 2.74, 1.525, '2.74 m', 0.22); g.m(2.74, 1.525, 2.74, 0, '1.525 m', 0.22); g.t(1.37, -0.25, 'net 15.25 cm high · table 76 cm high', { small: 1 });
+        return [-0.2, -0.38, 3.2, 1.95];
+      } },
+    squash: { re: /squash/, title: 'Squash court floor (9.75 × 6.4 m)', ground: '#b8864b',
+      note: '9.75 m long, 6.4 m wide. Short line 5.49 m from the front wall; service boxes 1.6 m square. Front-wall out line 4.57 m high, service line 1.78 m, tin 0.48 m.',
+      draw(g) {
+        g.r(0, 0, 9.75, 6.4, { red: 1 }); g.l(5.49, 0, 5.49, 6.4, { red: 1 }); g.l(5.49, 3.2, 9.75, 3.2, { red: 1 });
+        g.r(5.49, 0, 1.6, 1.6, { red: 1 }); g.r(5.49, 4.8, 1.6, 1.6, { red: 1 }); g.l(0, -0.15, 0, 6.55, { w: 4 });
+        g.m(0, 6.4, 9.75, 6.4, '9.75 m', 0.6); g.m(9.75, 6.4, 9.75, 0, '6.4 m', 0.6); g.m(0, 2.4, 5.49, 2.4, '5.49 m to the short line', 0); g.t(-0.2, 3.2, 'front wall', { small: 1, a: 'end' });
+        return [-1.7, -0.6, 11, 7.4];
+      } },
+    basketball: { re: /basket\s*ball|nba|fiba/, title: 'Basketball court (FIBA 28 × 15 m)', ground: '#c98a4b',
+      note: 'FIBA 28 × 15 m (NBA 94 × 50 ft). Ring 3.05 m high, 1.575 m in from the end line. Three-point line 6.75 m (6.6 m in the corners); key 4.9 m wide; free-throw line 5.8 m from the end line; centre circle radius 1.8 m.',
+      draw(g) {
+        g.r(0, 0, 28, 15); g.l(14, 0, 14, 15); g.c(14, 7.5, 1.8);
+        for (const [h, s] of [[1.575, 1], [26.425, -1]]) {
+          const e = s > 0 ? 0 : 28; g.r(s > 0 ? 0 : 22.2, 5.05, 5.8, 4.9); g.c(e + s * 5.8, 7.5, 1.8);
+          g.l(e, 0.9, e + s * 2.99, 0.9); g.l(e, 14.1, e + s * 2.99, 14.1);
+          g.a(h, 7.5, 6.75, s > 0 ? -77.9 : 102.1, s > 0 ? 77.9 : 257.9); g.a(h, 7.5, 1.25, s > 0 ? -90 : 90, s > 0 ? 90 : 270);
+          g.c(h, 7.5, 0.225, { thin: 1 }); g.l(e + s * 1.2, 6.6, e + s * 1.2, 8.4, { w: 3 });
+        }
+        g.m(0, 15, 28, 15, '28 m', 1.4); g.m(28, 15, 28, 0, '15 m', 1.4); g.m(1.575, 7.5, 8.325, 7.5, '6.75 m', 0); g.t(5.8, 4.4, 'free-throw line 5.8 m', { small: 1 });
+        return [-1.2, -1.2, 30.4, 17.6];
+      } },
+    volleyball: { re: /volley/, title: 'Volleyball court (18 × 9 m)', ground: '#d9822b',
+      note: '18 × 9 m with a free zone of at least 3 m (dashed). Attack lines 3 m from the net. Net 2.43 m high for men, 2.24 m for women. Beach volleyball: 16 × 8 m.',
+      draw(g) {
+        g.r(-3, -3, 24, 15, { dash: 1 }); g.r(0, 0, 18, 9); g.l(9, -0.6, 9, 9.6, { w: 3 }); g.l(6, 0, 6, 9); g.l(12, 0, 12, 9);
+        g.m(0, 9, 18, 9, '18 m', 1.4); g.m(18, 9, 18, 0, '9 m', 1.4); g.m(6, 2, 9, 2, '3 m', 0); g.t(9, -1, 'net 2.43 m (men) / 2.24 m (women)', { small: 1 });
+        return [-4, -4, 22, 13.5];
+      } },
+    kabaddi: { re: /kabaddi|kabadi/, title: 'Kabaddi court (men, 13 × 10 m)', ground: '#a8743f',
+      note: 'Men 13 × 10 m including 1 m lobbies on each side (women 12 × 8 m). Baulk line 3.75 m and bonus line 4.75 m from the mid line. Seven players on court; two halves of 20 minutes.',
+      draw(g) {
+        g.r(0, 0, 13, 10); g.l(0, 1, 13, 1); g.l(0, 9, 13, 9); g.l(6.5, 0, 6.5, 10, { w: 3 });
+        g.l(2.75, 1, 2.75, 9); g.l(10.25, 1, 10.25, 9); g.l(1.75, 1, 1.75, 9, { dash: 1 }); g.l(11.25, 1, 11.25, 9, { dash: 1 });
+        g.m(0, 10, 13, 10, '13 m', 0.9); g.m(13, 10, 13, 0, '10 m', 0.9); g.m(2.75, 5, 6.5, 5, '3.75 m baulk', 0); g.t(1.75, 0.6, 'bonus', { small: 1 }); g.t(6.5, -0.4, 'mid line', { small: 1 }); g.t(12, 0.6, 'lobby 1 m', { small: 1 });
+        return [-0.8, -1, 14.6, 11.6];
+      } },
+    netball: { re: /netball/, title: 'Netball court (30.5 × 15.25 m)', ground: '#2f6d8f',
+      note: '30.5 × 15.25 m in three equal thirds. Goal circle radius 4.9 m; centre circle 0.9 m across; goal ring 3.05 m high.',
+      draw(g) {
+        g.r(0, 0, 30.5, 15.25); g.l(10.167, 0, 10.167, 15.25); g.l(20.333, 0, 20.333, 15.25); g.c(15.25, 7.625, 0.45);
+        g.a(0, 7.625, 4.9, -90, 90); g.a(30.5, 7.625, 4.9, 90, 270); g.d(0.15, 7.625); g.d(30.35, 7.625);
+        g.m(0, 15.25, 30.5, 15.25, '30.5 m', 1.5); g.m(30.5, 15.25, 30.5, 0, '15.25 m', 1.5); g.t(2.5, 6.6, 'r 4.9 m', { small: 1 });
+        return [-1.2, -1.2, 32.6, 18.2];
+      } },
+    athletics: { re: /athlet|running\s*track|track\b|400\s*m/, title: 'Standard 400 m athletics track', ground: '#2e7d32',
+      note: '400 m in lane 1 (measured 0.30 m out from the kerb). Straights 84.39 m; bend radius 36.5 m to the kerb; nine lanes of 1.22 m.',
+      draw(g) {
+        const c1 = 47.48, c2 = 47.48 + 84.39, cy = 47.48;
+        g.r(0, 0, 179.35, 94.96, { none: 1, fill: '#b5513a' });
+        for (let i = 0; i <= 9; i++) { const r = 36.5 + i * 1.22; g.l(c1, cy - r, c2, cy - r, { thin: i % 9 }); g.l(c1, cy + r, c2, cy + r, { thin: i % 9 }); g.a(c1, cy, r, 90, 270, { thin: i % 9 }); g.a(c2, cy, r, -90, 90, { thin: i % 9 }); }
+        g.r(c1, cy - 36.5, 84.39, 73, { none: 1, fill: '#2e7d32' }); g.c(c1, cy, 36.5, { none: 1, fill: '#2e7d32' }); g.c(c2, cy, 36.5, { none: 1, fill: '#2e7d32' });
+        g.m(c1, cy + 50, c2, cy + 50, '84.39 m straight', 0); g.m(c1, cy, c1 - 36.5, cy, 'r 36.5 m', 0); g.t((c1 + c2) / 2, cy, 'infield: football pitch and field events', { small: 1 }); g.t((c1 + c2) / 2, 4, '9 lanes × 1.22 m', { small: 1 });
+        return [-4, -4, 183, 104];
+      } },
+    swimming: { re: /swim|pool/, title: 'Olympic swimming pool (50 × 25 m)', ground: '#0e5f86',
+      note: '50 m long and 25 m wide; 10 lanes of 2.5 m (8 used in races, outer two as buffers); depth at least 2 m, 3 m recommended. Backstroke flags 5 m from each end; 15 m marks limit underwater swimming. Short-course pools are 25 m.',
+      draw(g) {
+        g.r(0, 0, 50, 25, { fill: '#2b9bd1' }); for (let i = 1; i < 10; i++) g.l(0, i * 2.5, 50, i * 2.5, { dash: 1 });
+        g.l(5, 0, 5, 25, { thin: 1 }); g.l(45, 0, 45, 25, { thin: 1 }); g.l(15, 0, 15, 25, { thin: 1, dash: 1 }); g.l(35, 0, 35, 25, { thin: 1, dash: 1 });
+        g.m(0, 25, 50, 25, '50 m', 2.4); g.m(50, 25, 50, 0, '25 m', 2.4); g.t(2.5, -0.8, '5 m flags', { small: 1 }); g.t(15, -0.8, '15 m', { small: 1 }); g.t(25, 3.75, 'lane 2.5 m', { small: 1 });
+        return [-2, -2.2, 54, 29.6];
+      } },
+    baseball: { re: /baseball|softball/, title: 'Baseball infield', ground: '#2e7d32',
+      note: 'Bases 90 ft (27.43 m) apart; pitcher\'s plate 60 ft 6 in (18.44 m) from home plate; foul lines run out from home at right angles to each other (drawn to 60 m; fences are usually 99–122 m away).',
+      draw(g) {
+        const hx = 45, hy = 62, h = 19.396;
+        g.p([[hx, hy], [hx + h, hy - h], [hx, hy - 2 * h], [hx - h, hy - h]], { fill: '#b98a55' });
+        g.l(hx, hy, hx + 42.4, hy - 42.4); g.l(hx, hy, hx - 42.4, hy - 42.4); g.c(hx, hy - 18.44, 2.74, { fill: '#b98a55' }); g.d(hx, hy - 18.44);
+        for (const [x, y] of [[hx + h, hy - h], [hx, hy - 2 * h], [hx - h, hy - h], [hx, hy]]) g.d(x, y);
+        g.m(hx, hy, hx + h, hy - h, '27.43 m (90 ft)', 3); g.m(hx, hy, hx, hy - 18.44, '18.44 m', 0); g.t(hx, hy + 3, 'home plate', { small: 1 });
+        return [-1, 10, 91, 67];
+      } },
+    golf: { re: /golf/, title: 'Golf hole and ball, to scale (millimetres)', ground: '#3d8b3d',
+      note: 'Hole 108 mm (4.25 in) across and at least 101.6 mm deep. Ball at least 42.67 mm (1.68 in) across and at most 45.93 g. At most 14 clubs. Typical men\'s hole lengths: par 3 up to about 250 yd, par 4 about 251–470 yd, par 5 about 471 yd or more.',
+      draw(g) {
+        g.c(55, 60, 54, { fill: '#1b3d1b' }); g.c(140, 60, 21.335, { fill: '#ffffff', dark: 1 });
+        g.m(1, 125, 109, 125, 'hole 108 mm', 0); g.m(118.665, 95, 161.335, 95, 'ball 42.67 mm', 0);
+        return [-6, -2, 176, 134];
+      } }
+  };
+  function field(code) {
+    const want = (code.split('\n').map(x => x.trim()).find(x => x && !/^title\s*:/i.test(x)) || '').toLowerCase();
+    const key = Object.keys(SPORTS).find(k => SPORTS[k].re.test(want));
+    if (!key) throw new Error('no layout for "' + want.slice(0, 40) + '"; drawn sports: football, cricket, cricket pitch, hockey, rugby, tennis, badminton, table tennis, squash, basketball, volleyball, kabaddi, netball, athletics, swimming, baseball, golf');
+    const sp = SPORTS[key], items = [];
+    const g = { r: (...a) => items.push(['r', ...a]), l: (...a) => items.push(['l', ...a]), c: (...a) => items.push(['c', ...a]), a: (...a) => items.push(['a', ...a]),
+      d: (...a) => items.push(['d', ...a]), t: (...a) => items.push(['t', ...a]), m: (...a) => items.push(['m', ...a]), p: (...a) => items.push(['p', ...a]) };
+    const box = sp.draw(g);
+    const W = 640, pad = 8, k = (W - 2 * pad) / (box[2] - box[0]), H = Math.round((box[3] - box[1]) * k + 2 * pad);
+    const X = x => (pad + (x - box[0]) * k).toFixed(1), Y = y => (pad + (y - box[1]) * k).toFixed(1);
+    const line = '#ffffff', dim = '#ffd54a';
+    const st = (o = {}) => o.none ? `fill="${o.fill || 'none'}" stroke="none"` : `fill="${o.fill || 'none'}" stroke="${o.red ? '#d32f2f' : o.dark ? '#222' : line}" stroke-width="${o.w || (o.thin ? 1 : 2)}"${o.dash ? ' stroke-dasharray="6 5"' : ''}`;
+    let s = `<rect width="${W}" height="${H}" fill="${sp.ground}" rx="10"/>`;
+    for (const it of items) {
+      const [t, ...v] = it;
+      if (t === 'r') s += `<rect x="${X(v[0])}" y="${Y(v[1])}" width="${(v[2] * k).toFixed(1)}" height="${(v[3] * k).toFixed(1)}" ${st(v[4])}/>`;
+      else if (t === 'l') s += `<line x1="${X(v[0])}" y1="${Y(v[1])}" x2="${X(v[2])}" y2="${Y(v[3])}" ${st(v[4])} stroke-linecap="round"/>`;
+      else if (t === 'c') s += `<circle cx="${X(v[0])}" cy="${Y(v[1])}" r="${(v[2] * k).toFixed(1)}" ${st(v[3])}/>`;
+      else if (t === 'p') s += `<path d="M${v[0].map(([x, y]) => X(x) + ' ' + Y(y)).join('L')}Z" ${st(v[1])}/>`;
+      else if (t === 'a') {
+        const [cx, cy, r, a1, a2, o] = v, P = a => [X(cx + r * Math.cos(a * DEG)), Y(cy + r * Math.sin(a * DEG))];
+        const [x1, y1] = P(a1), [x2, y2] = P(a2);
+        s += `<path d="M${x1} ${y1}A${(r * k).toFixed(1)} ${(r * k).toFixed(1)} 0 ${(a2 - a1) % 360 > 180 ? 1 : 0} 1 ${x2} ${y2}" ${st(o)}/>`;
+      } else if (t === 'd') s += `<circle cx="${X(v[0])}" cy="${Y(v[1])}" r="3" fill="${v[2]?.dark ? '#222' : line}"/>`;
+      else if (t === 't') s += `<text x="${X(v[0])}" y="${Y(v[1])}" fill="${line}" font-size="${v[3]?.small ? 11 : 12.5}" text-anchor="${v[3]?.a || 'middle'}" dominant-baseline="middle" style="opacity:.95">${esc(v[2])}</text>`;
+      else if (t === 'm') {
+        const [x1, y1, x2, y2, label, off] = v, len = Math.hypot(x2 - x1, y2 - y1) || 1, ux = (x2 - x1) / len, uy = (y2 - y1) / len, nx = -uy, ny = ux;
+        const a = [x1 + nx * off, y1 + ny * off], b = [x2 + nx * off, y2 + ny * off];
+        const ang = Math.atan2(uy, ux) / DEG, flip = ang > 90 || ang <= -90, rot = flip ? ang + 180 : ang;
+        const mx = +X((a[0] + b[0]) / 2), my = +Y((a[1] + b[1]) / 2), side = off >= 0 ? 1 : -1, tx = mx + nx * 11 * side, ty = my + ny * 11 * side;
+        s += `<line x1="${X(a[0])}" y1="${Y(a[1])}" x2="${X(b[0])}" y2="${Y(b[1])}" stroke="${dim}" stroke-width="1.5" marker-start="url(#zzfa)" marker-end="url(#zzfa)"/>`;
+        s += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" fill="${dim}" font-size="12" font-weight="600" text-anchor="middle" dominant-baseline="middle" transform="rotate(${rot.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${esc(label)}</text>`;
+      }
+    }
+    const defs = `<defs><marker id="zzfa" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="${dim}"/></marker></defs>`;
+    const title = (code.match(/^\s*title\s*:\s*(.+)$/im) || [])[1] || sp.title;
+    return wrap(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}" style="font-family:system-ui,sans-serif">${defs}${s}</svg>`, title, sp.note + ' Drawn to scale.');
+  }
+
   function html(lang, code) {
     lang = String(lang || '').toLowerCase();
     try {
+      if (lang === 'field' || lang === 'court' || lang === 'pitch') return field(code);
       if (lang === 'plot3d' || lang === 'surface') return plot3d(code);
       if (lang === 'bar' || lang === 'chart') return bars(code);
       return plot2d(code);
     } catch (e) { return fail(e.message || 'error'); }
   }
-  const LANGS = new Set(['plot', 'graph', 'plot3d', 'surface', 'bar', 'chart']);
+  const LANGS = new Set(['plot', 'graph', 'plot3d', 'surface', 'bar', 'chart', 'field', 'court', 'pitch']);
   window.ZZPlot = { html, handles: lang => LANGS.has(String(lang || '').toLowerCase()), compile };
 })();

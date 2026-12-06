@@ -1,15 +1,15 @@
 {
- "version": "2.0.25",
- "notes": "ZBZAI 2.0.25: reminders and scheduled updates (\"remind me at 1900...\", \"every hour give me an update on...\"), online models that keep themselves up to date, and field camp network knowledge. Everything you taught is kept.",
+ "version": "2.0.26",
+ "notes": "ZBZAI 2.0.26: chats panel and canvas like modern AI apps, true-to-scale sports field and court drawings, and merging other ZBZAI or BDMAI backups into your vault. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "c618495d1dcecbbd8f879af25baec941e28f56b977e53b814ead5f01a883ad73",
- "size_zbzai": 1758075,
+ "sha256_zbzai": "ab8183ddc397593ba20ea80a821cdb0aaee55abab18a2cc10853160f6484a5e7",
+ "size_zbzai": 1801948,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "62db1b387554ed565e14c8ad0ddf505ec569b445312690ab74da759d43e575e5",
+ "sha256_zbzai_portable": "5600a5f5f6bcd4e0e8e4623f7dccf6748eb07d50c61a38da0d20e96c36d84e59",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "28b8375a122540466874a39d248ce95459032630097c244ed587c349a36ef9ee",
- "size": 1758425,
+ "sha256": "69d075a5e1ad051ef3979a60edbd3657bd5eee274aeba1f6e5f32b8c0170786e",
+ "size": 1802286,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "3391d8ee51c11a7311447f2a306fd44a3e19f260b3882cdc35ce11030b90f09e",
+ "sha256_portable": "3e33e38c24e1da3032a5abb8c231de73fd35e4fdce954806fbbef003adc2ddae",
  "copyright": "Copyright © ZyeemZia"
 }
