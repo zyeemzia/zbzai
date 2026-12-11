@@ -1,15 +1,15 @@
 {
- "version": "2.0.28",
- "notes": "ZBZAI 2.0.28: Full offline courses on international humanitarian law, the UN legal system, UN and military peacekeeping-intelligence and UN and Bangladesh law, with a guide to SUR, MOU, COE, SOFA, ROE and other deployment terms. Everything you taught is kept.",
+ "version": "2.0.29",
+ "notes": "ZBZAI 2.0.29: Duet, the AI that writes to you first: a morning brief, dates coming up in what you taught, things you said you would do, questions to ask again, backups and a watched folder. It only suggests; nothing changes until you press its button. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "e2f333ce9d442c9b6f205af74f415c15d24f5c85d33c989244b6abaa7b0a213c",
- "size_zbzai": 1976149,
+ "sha256_zbzai": "ccfcaddb2dd1c73c00f8b781b3315afd82a85219e0d3805eee7b96272bd59638",
+ "size_zbzai": 2035179,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "27f98ad94a090a73fad5831a2b51ac910344b578ee45a0d14d2079aa8d207816",
+ "sha256_zbzai_portable": "9c5e2780a0c314994c83406737f57c7f68cb3b9b67a39357c2b7d185eb2678ed",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "3165a579b493eb8aef746aceba412f7d125b07abb66f979236fda88bec2d7df6",
- "size": 1976456,
+ "sha256": "172188b4e61327ef776b15ed2a2bfa8534d241eb35f60e853548e151aaf8eaf1",
+ "size": 2035482,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "47eff9c5c697ef08da3e3d528d69c44335fbbee10adaf79cb9a252ce9fb0f3c5",
+ "sha256_portable": "f49a7e42510c8b3de7abafcbeacca4d209a59d45d7a1f763271dc6f9c5a407ad",
  "copyright": "Copyright © ZyeemZia"
 }
