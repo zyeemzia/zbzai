@@ -1,15 +1,15 @@
 {
- "version": "2.0.27",
- "notes": "ZBZAI 2.0.27: a Writing studio (grammar for Bangla, English and French, rewriting, plagiarism and AI checks, papers up to 10,000 words in IEEE, APA and other formats) and local AI that fits your computer, from small PCs to RTX Spark. Everything you taught is kept.",
+ "version": "2.0.28",
+ "notes": "ZBZAI 2.0.28: Full offline courses on international humanitarian law, the UN legal system, UN and military peacekeeping-intelligence and UN and Bangladesh law, with a guide to SUR, MOU, COE, SOFA, ROE and other deployment terms. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "77b2d6d9d4073dc0fe54f9d5173b1fc277787cfdbfcb72ed766c70a4f427bd00",
- "size_zbzai": 1892363,
+ "sha256_zbzai": "e2f333ce9d442c9b6f205af74f415c15d24f5c85d33c989244b6abaa7b0a213c",
+ "size_zbzai": 1976149,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "987a20ed73a43c57fb70f5501173f81d8eb2d868b0b609b4a3ad67e73d110883",
+ "sha256_zbzai_portable": "27f98ad94a090a73fad5831a2b51ac910344b578ee45a0d14d2079aa8d207816",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "26e48fa18a352aed73568892e795334424017a9204add57e77f632e5716f03dc",
- "size": 1892694,
+ "sha256": "3165a579b493eb8aef746aceba412f7d125b07abb66f979236fda88bec2d7df6",
+ "size": 1976456,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "8ea6ea27070a2401343692e2d6ec0ed0fe00a2dba312f5066490e53893996024",
+ "sha256_portable": "47eff9c5c697ef08da3e3d528d69c44335fbbee10adaf79cb9a252ce9fb0f3c5",
  "copyright": "Copyright © ZyeemZia"
 }
