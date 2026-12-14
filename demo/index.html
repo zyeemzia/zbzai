@@ -366,6 +366,7 @@
         </select>
       </label>
       <label>Local model (Ollama) <input id="sModel" placeholder="empty = first installed model"></label>
+      <label>Answer speed <select id="sSpeed"><option value="auto">Smart shift: fast for quick questions, deep thinking when asked why, compare or plan</option><option value="fast">Always fast (older PCs)</option><option value="deep">Always think deeply (strong PCs)</option></select></label>
       <label>Ollama address <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
       <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
         <div class="row"><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download the best model for this computer</button><span class="muted small" id="sLocalPullMsg"></span></div>
@@ -429,14 +430,16 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="seed.js?v=8c1c83b2bf"></script>
+<script src="seed.js?v=89f01c719f"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=7b82a2627c"></script>
+<script src="app.js?v=8055b8c056"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
-<script src="writing.js?v=e0530e7dc9"></script>
+<script src="writing.js?v=6a93170334"></script>
 <script src="duet.js"></script>
-<script src="coworkers.js?v=755f62e48c"></script>
+<script src="personal.js"></script>
+<script src="writepro.js"></script>
+<script src="coworkers.js?v=69c938e588"></script>
 <script>/* ZyeemZia house style: justified writing. Paragraphs and list text that read left-aligned are justified; centred text, headings, buttons and columns too narrow to justify cleanly stay as they are. Copyright © ZyeemZia */(function(){var S='p,li,dd,blockquote';function j(r){if(!r||!r.querySelectorAll)return;var L=r.querySelectorAll(S);for(var i=0;i<L.length;i++){var e=L[i];if(e.getAttribute('data-zj'))continue;e.setAttribute('data-zj','1');var a=getComputedStyle(e).textAlign;if(a==='start'||a==='left'||a==='-webkit-auto'){var w=e.clientWidth;if(!w||w>=280)e.style.textAlign='justify'}}}function go(){j(document);if(!window.MutationObserver)return;new MutationObserver(function(m){for(var i=0;i<m.length;i++){var N=m[i].addedNodes;for(var k=0;k<N.length;k++){var n=N[k];if(n.nodeType===1)j(n.matches&&n.matches(S)?n.parentNode:n)}}}).observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
 </body>
 </html>

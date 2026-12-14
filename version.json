@@ -1,15 +1,15 @@
 {
- "version": "2.0.29",
- "notes": "ZBZAI 2.0.29: Duet, the AI that writes to you first: a morning brief, dates coming up in what you taught, things you said you would do, questions to ask again, backups and a watched folder. It only suggests; nothing changes until you press its button. Everything you taught is kept.",
+ "version": "2.0.30",
+ "notes": "ZBZAI 2.0.30: its own trained brain, which reasons step by step, says honestly when it does not know, and answers from your notes with the source named; a You panel for what it should know about you, memory, learning mode and temporary chats; pro writing tools; browser control; its own built-in engine with Qwen 3.5 brains (built on Qwen, Apache 2.0) and Smart shift, which picks the fastest brain your PC can run. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "ccfcaddb2dd1c73c00f8b781b3315afd82a85219e0d3805eee7b96272bd59638",
- "size_zbzai": 2035179,
+ "sha256_zbzai": "5acc88c302c73dcdc7829063a361fcc4951af5c8372756c7a2e7e92949f1572f",
+ "size_zbzai": 2138612,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "9c5e2780a0c314994c83406737f57c7f68cb3b9b67a39357c2b7d185eb2678ed",
+ "sha256_zbzai_portable": "dea53c272cca22606d514ec32b7f8ca5e691486ac4cd9035041daa482a03418c",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "172188b4e61327ef776b15ed2a2bfa8534d241eb35f60e853548e151aaf8eaf1",
- "size": 2035482,
+ "sha256": "c2a409cddbce628ac514b6e41d06febc444409d3d4e6e0cd0054dbed08250877",
+ "size": 2138898,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "f49a7e42510c8b3de7abafcbeacca4d209a59d45d7a1f763271dc6f9c5a407ad",
+ "sha256_portable": "dcc3ab7557944c80df4aecc33363382d6ec3f17cd4681a83b4b78c097ea72ef7",
  "copyright": "Copyright © ZyeemZia"
 }
