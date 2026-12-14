@@ -1,15 +1,15 @@
 {
- "version": "2.0.30",
- "notes": "ZBZAI 2.0.30: its own trained brain, which reasons step by step, says honestly when it does not know, and answers from your notes with the source named; a You panel for what it should know about you, memory, learning mode and temporary chats; pro writing tools; browser control; its own built-in engine with Qwen 3.5 brains (built on Qwen, Apache 2.0) and Smart shift, which picks the fastest brain your PC can run. Everything you taught is kept.",
+ "version": "2.0.31",
+ "notes": "ZBZAI 2.0.31: its own trained brain, which reasons step by step, says honestly when it does not know, and answers from your notes with the source named; a You panel for what it should know about you, memory, learning mode and temporary chats; pro writing tools; browser control; its own built-in engine with Qwen 3.5 brains (built on Qwen, Apache 2.0) and Smart shift, which picks the fastest brain your PC can run. The installer also adds the trained brain when a LOCAL-AI-PACK folder sits beside it, for PCs with no internet. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "5acc88c302c73dcdc7829063a361fcc4951af5c8372756c7a2e7e92949f1572f",
- "size_zbzai": 2138612,
+ "sha256_zbzai": "b84c25fc94e5e06e33b6707a71d0df8b4e3e237fddf7347efe2e263467e4199d",
+ "size_zbzai": 2139378,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "dea53c272cca22606d514ec32b7f8ca5e691486ac4cd9035041daa482a03418c",
+ "sha256_zbzai_portable": "a7a2dd82f023e206df22bceb74c701621f1d994dd4c107ff9cad7dffc70a69c5",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "c2a409cddbce628ac514b6e41d06febc444409d3d4e6e0cd0054dbed08250877",
- "size": 2138898,
+ "sha256": "1a7f2b63d34a382e75fcea0c694675c8d74cb61baf8eb5d72b5735c374aa8e71",
+ "size": 2139664,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "dcc3ab7557944c80df4aecc33363382d6ec3f17cd4681a83b4b78c097ea72ef7",
+ "sha256_portable": "76ec64fc7ba496b6611892aee41f5af7ca747a14dd336b43c42a23fe63fb917e",
  "copyright": "Copyright © ZyeemZia"
 }
