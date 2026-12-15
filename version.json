@@ -1,15 +1,15 @@
 {
- "version": "2.0.32",
- "notes": "ZBZAI 2.0.32: Faster answers: the brain loads when the app opens and stays ready between questions, so the first words come at once; the trained brain is always chosen first, with a memory size matched to the graphics card. Everything you taught is kept.",
+ "version": "2.0.33",
+ "notes": "ZBZAI 2.0.33: Smoother install, update and uninstall: ZBZAI always appears in Apps and Control Panel and repairs its entry by itself, setup always updates the copy you already have instead of making a second one, and updates are accepted only with a verified fingerprint. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "031d836ba1f70718b66c5bc5042f47335cf9e3268f5b696674ae11c8c1b587e0",
- "size_zbzai": 2143536,
+ "sha256_zbzai": "3e50ab9d5745888e1fd591a261fdec56d1727615c83478127e5b2efcc81e91a5",
+ "size_zbzai": 2150546,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "1d089df9948e767264b4f3ecfe370cdfcc1caae39b1cb34c7e9484a47ab84acc",
+ "sha256_zbzai_portable": "eb4d12a5f7819cc4a48688fca2fcdf18cc7cac08e0d1f2c942411a968c6a67ec",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "88be79eefaa0f9e40eb3f39396ee6a6c0f7caf50885be85bb13b0040293d7554",
- "size": 2143822,
+ "sha256": "f458d64211fe57276fe080c2a8a95ffbab8ab0f3a946a995cd8fddf011512947",
+ "size": 2150832,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "2088670765dc203575924cf968678488ae45e98ba9863679df4de92138ebb84d",
+ "sha256_portable": "f97e9ad7564b44c20edfb0ef0400c8dac5971c54dc68b40e7a0a244822d34073",
  "copyright": "Copyright © ZyeemZia"
 }
