@@ -1,15 +1,15 @@
 {
- "version": "2.0.31",
- "notes": "ZBZAI 2.0.31: its own trained brain, which reasons step by step, says honestly when it does not know, and answers from your notes with the source named; a You panel for what it should know about you, memory, learning mode and temporary chats; pro writing tools; browser control; its own built-in engine with Qwen 3.5 brains (built on Qwen, Apache 2.0) and Smart shift, which picks the fastest brain your PC can run. The installer also adds the trained brain when a LOCAL-AI-PACK folder sits beside it, for PCs with no internet. Everything you taught is kept.",
+ "version": "2.0.32",
+ "notes": "ZBZAI 2.0.32: Faster answers: the brain loads when the app opens and stays ready between questions, so the first words come at once; the trained brain is always chosen first, with a memory size matched to the graphics card. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "b84c25fc94e5e06e33b6707a71d0df8b4e3e237fddf7347efe2e263467e4199d",
- "size_zbzai": 2139378,
+ "sha256_zbzai": "031d836ba1f70718b66c5bc5042f47335cf9e3268f5b696674ae11c8c1b587e0",
+ "size_zbzai": 2143536,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "a7a2dd82f023e206df22bceb74c701621f1d994dd4c107ff9cad7dffc70a69c5",
+ "sha256_zbzai_portable": "1d089df9948e767264b4f3ecfe370cdfcc1caae39b1cb34c7e9484a47ab84acc",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "1a7f2b63d34a382e75fcea0c694675c8d74cb61baf8eb5d72b5735c374aa8e71",
- "size": 2139664,
+ "sha256": "88be79eefaa0f9e40eb3f39396ee6a6c0f7caf50885be85bb13b0040293d7554",
+ "size": 2143822,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "76ec64fc7ba496b6611892aee41f5af7ca747a14dd336b43c42a23fe63fb917e",
+ "sha256_portable": "2088670765dc203575924cf968678488ae45e98ba9863679df4de92138ebb84d",
  "copyright": "Copyright © ZyeemZia"
 }
