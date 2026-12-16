@@ -369,7 +369,8 @@
       <label>Answer speed <select id="sSpeed"><option value="auto">Smart shift: fast for quick questions, deep thinking when asked why, compare or plan</option><option value="fast">Always fast (older PCs)</option><option value="deep">Always think deeply (strong PCs)</option></select></label>
       <label>Ollama address <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
       <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
-        <div class="row"><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download the best model for this computer</button><span class="muted small" id="sLocalPullMsg"></span></div>
+        <label>Brain <select id="sBrainPick"><option value="">Automatic: the best brain for this computer</option></select></label>
+        <div class="row"><button type="button" class="ghost" id="sBrainUse">Use this brain</button><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download</button><span class="muted small" id="sLocalPullMsg"></span></div>
         <p class="muted small">Works with any free local AI server: Ollama, LM Studio, llama.cpp, Jan, vLLM or NVIDIA NIM, found by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
         <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
@@ -430,9 +431,9 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="seed.js?v=5d730f28cd"></script>
+<script src="seed.js?v=d0fe1381a4"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=8055b8c056"></script>
+<script src="app.js?v=4d41a8bc02"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
 <script src="writing.js?v=6a93170334"></script>
