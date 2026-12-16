@@ -1,15 +1,15 @@
 {
- "version": "2.0.35",
- "notes": "ZBZAI 2.0.35: Asking for several military abbreviations at once (for example Brigade, Headquarters and Commanding Officer) now gives exact answers instantly from the BD MIL abbreviation list, and the GIS knowledge is no longer stored twice.",
+ "version": "2.0.36",
+ "notes": "ZBZAI 2.0.36: ZyeemZia AI online now keeps answering all day with five free backup AIs; pictures (PNG, JPG, WebP, SVG), more sound and video kinds (M4A, OGG, FLAC, WebM, GIF); Duet and You buttons sit neatly above the message box; office tools and GIS knowledge; ready to download ZBZAI's own trained brain when it is published. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "29c7a5d8e8a57296a947fa97112291e3368152ce756c0945b33c852684b2a4f6",
- "size_zbzai": 2170978,
+ "sha256_zbzai": "a4e065702da257705637941ab87bc13fa546c801c01e7eeb1216457a8b9993fe",
+ "size_zbzai": 2139565,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "5419a4a8a7a6ff35861e3dc33b67189dd425870cda58ac604bd952aa501301fa",
+ "sha256_zbzai_portable": "bd7b3a516367af3bac1113d21f2b563a6d28da88332591117a376d8873289fb1",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "5a94bb82fc3b7634446953c30116589c17bda2c732feab06af63e8648e01b3ad",
- "size": 2171256,
+ "sha256": "1dddf6d89446cbe933d0212799546bd4474c96dba10f67728e87e0cf0108b3b0",
+ "size": 2139847,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "2a62e3bc6f936581118139495395287e1638dc6c0937305e36ea2a4b0d258a25",
+ "sha256_portable": "b4de2c9f10489079859a01db1dca8bf481553355ee83859ae613986f3a768b49",
  "copyright": "Copyright © ZyeemZia"
 }

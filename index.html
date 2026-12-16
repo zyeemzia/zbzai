@@ -72,7 +72,6 @@ ol.how{margin:0;padding-left:1.2em;color:var(--ink2)}ol.how li{margin:8px 0}code
 details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:10px 0}details summary{cursor:pointer;font-weight:600}details p{color:var(--ink2);margin:10px 0 0}
 .foot{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--ink3);font-size:.92rem}.foot a{color:var(--ink2);margin:0 8px}.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 24px;text-align:left;margin:22px 0 26px}.sites b{display:block;color:var(--ink);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}.sites a{display:block;margin:0 0 4px}
 </style>
-<script src="https://ai.zyeemzia.com/widget.js" defer></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -87,17 +86,17 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
     <h1>Your own AI,<br><span>on your own network</span></h1>
     <p class="lead">Install ZBZAI from one file on a Windows PC, and every phone, tablet and computer on your local network can use that one private AI: it reads your Word, Excel, PowerPoint and PDF files, hands back real office documents, edits video and turns songs into music. No internet, no accounts, nothing leaves the building. Teach it your knowledge and it grows smarter every day.</p>
     <div class="cta"><a class="btn main" href="/download/ZBZAI-Setup.exe" download><i class="gi gi-download" aria-hidden="true"></i>Download for Windows</a><a class="btn" href="#demo"><i class="gi gi-play" aria-hidden="true"></i>Try the live demo</a></div>
-    <p class="tiny">Version 2.0.35 · one-file setup, 13.2 MB · Windows 10/11, nothing else to install · <a href="/download/ZBZAI-Engine.zip" download>zip for Linux and macOS</a></p>
+    <p class="tiny">Version 2.0.36 · one-file setup, 13.1 MB · Windows 10/11, nothing else to install · <a href="/download/ZBZAI-Engine.zip" download>zip for Linux and macOS</a></p>
   </div>
   <div class="term" aria-label="What the ZBZAI window shows">
     <div class="bar"><i></i><i></i><i></i><span>ZBZAI</span></div>
 <pre><span class="g">==============================================================</span>
-  ZBZAI 2.0.35  ·  ZyeemZia offline LAN AI engine  ·  Copyright © ZyeemZia
+  ZBZAI 2.0.36  ·  ZyeemZia offline LAN AI engine  ·  Copyright © ZyeemZia
 <span class="g">==============================================================</span>
   Open on this computer:   <span class="c">http://127.0.0.1:8765/</span>
   Open on the local network: <span class="c">http://192.168.1.20:8765/</span>   &lt;- share this one
 
-  Brain now: <span class="k">ZBZAI's own brain (zbzai-brain), fully offline</span>
+  Brain now: <span class="k">local model (qwen2.5:7b) via Ollama, fully offline</span>
   Online backup brain: <span class="c">ZyeemZia AI (free)</span>
   Admin PIN: 482913  (needed for settings and removing knowledge)
   Learned 6 starter document(s) from the knowledge folder.
@@ -122,7 +121,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
 <section><div class="wrap">
   <div class="sec-h"><h2>Three free brains, chosen automatically</h2><p>ZBZAI always uses the best brain available and falls back on its own if one stops working. All three are free: no keys, no subscriptions. Anyone who has their own key can add more.</p></div>
   <div class="brains">
-    <div class="card brain" style="--c:#16a34a"><span class="tag">Offline · private</span><h3>ZBZAI's own brain</h3><p>ZBZAI has its own trained brain: it thinks step by step, says honestly when it does not know, and answers from your documents with the source named. Online, press "Download the best model for this computer" in Settings once (with the free Ollama) and ZBZAI fetches its own brain by itself. For a PC with no internet, make an offline pack below and the installer adds the brain too. After that it needs no internet at all. Smart shift picks the fastest brain your PC can run. Built on Qwen 3.5 (Apache 2.0).</p></div>
+    <div class="card brain" style="--c:#16a34a"><span class="tag">Offline · private</span><h3>Local AI model</h3><p>An open model (Qwen, Llama and others) running on the ZBZAI computer through Ollama. Download it once with GET-LOCAL-MODEL.bat; after that, ZBZAI needs no internet at all.</p></div>
     <div class="card brain" style="--c:#0ea5e9"><span class="tag">Online · free</span><h3>ZyeemZia AI</h3><p>Whenever the computer is online, ZBZAI can answer with ZyeemZia AI's free open models, grounded in your own knowledge. No key, no account. Lose the connection and it switches back by itself.</p></div>
     <div class="card brain" style="--c:#c9973d"><span class="tag">Always on</span><h3>Knowledge vault</h3><p>Even with no model at all, ZBZAI answers straight from everything it has learned, with sources, and from its offline copy of the ZyeemZia AI knowledge library. Voice typing, fast pages and justified writing are built in. When it is online and no model can answer, it looks the question up for free and writes the answer itself, with numbered sources, in English or Bangla. It also researches a topic in depth, and checks and runs the code it writes. With your permission it can also work on the PC: make folders, move files and save answers. Ask to see something and it shows real pictures, and tells you what each one shows. Nothing to install.</p></div>
     <div class="card brain" style="--c:#8b5cf6"><span class="tag">Optional · your own key</span><h3>Your choice of models</h3><p>Have a key for Claude, ChatGPT, Gemini, DeepSeek, Groq, Mistral, Grok or OpenRouter? Paste it in Settings and choose it, or keep it as a backup that answers when another brain cannot.</p></div>
@@ -133,7 +132,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
   <div class="sec-h"><h2>Built to grow, step by step</h2><p>Start wherever you are today. ZBZAI grows with you without changing how anyone uses it.</p></div>
   <div class="journey">
     <div class="card"><div class="when">Day 1</div><h3>Start online, free</h3><p>Online? ZBZAI answers with ZyeemZia AI straight away, no key needed, while you build up your knowledge.</p></div>
-    <div class="card"><div class="when">Week 1</div><h3>Go offline</h3><p>Get ZBZAI's own brain from Settings or with an offline pack. ZBZAI switches to it automatically: same app, no internet.</p></div>
+    <div class="card"><div class="when">Week 1</div><h3>Go offline</h3><p>Install a local model. ZBZAI switches to it automatically: same app, no internet.</p></div>
     <div class="card"><div class="when">Every day</div><h3>Teach it</h3><p>Procedures, manuals, lessons, good answers. The vault grows and answers get sharper.</p></div>
     <div class="card"><div class="when">Later</div><h3>Scale up</h3><p>A bigger model on a stronger PC. Back up in one click, install ZBZAI there and restore: everything ZBZAI knows moves with it.</p></div>
   </div>
@@ -147,10 +146,6 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
     <div class="card"><div class="ico"><i class="gi gi-video lg" aria-hidden="true"></i></div><h3>Video</h3><p>Cut, join, add music or a logo, title and caption, reshape for YouTube, Reels or square, change speed and convert to MP4, WebM, GIF or MP3. Or turn photos and clips into a narrated video. Works offline with the free ffmpeg tool.</p></div>
     <div class="card"><div class="ico"><i class="gi gi-music lg" aria-hidden="true"></i></div><h3>Songs</h3><p>Original songs in Bangla, English, Arabic and more: verses and chorus with chords, key, tempo and strumming, in folk, pop, anthem, nasheed or lullaby style. ZBZAI then plays it as a real instrumental made from its chords, and makes a music video from your photos with the words as captions.</p></div>
     <div class="card"><div class="ico"><i class="gi gi-team lg" aria-hidden="true"></i></div><h3>Coworkers</h3><p>Sixteen ready-made AI coworkers, from Word writer and Excel analyst to PowerPoint builder, file editor, video studio planner and narrator, plus your own. They work offline with a local model and export to Word, Excel, PowerPoint, PDF, Access, CSV, audio and video.</p></div>
-    <div class="card"><div class="ico"><i class="gi gi-chat lg" aria-hidden="true"></i></div><h3>Duet</h3><p>The AI that writes to you first: a morning brief, dates coming up in what you taught, things you said you would do, questions worth asking again, backups and a watched folder. It only suggests; nothing changes until you press its button.</p></div>
-    <div class="card"><div class="ico"><i class="gi gi-lock lg" aria-hidden="true"></i></div><h3>You</h3><p>Tell ZBZAI about yourself once and it answers with that in mind. Say "remember that ..." or "forget that ...", turn on learning mode to be taught step by step, or use a temporary chat that leaves no trace. Each person's own, kept in their own browser.</p></div>
-    <div class="card"><div class="ico"><i class="gi gi-doc lg" aria-hidden="true"></i></div><h3>Pro writing</h3><p>Paraphrase in several modes, rewrite in a natural voice, see a sentence-by-sentence view with fixes, and put copied passages in your own words. Grammar, plain English, formal tone and cited research are built in.</p></div>
-    <div class="card"><div class="ico"><i class="gi gi-ext lg" aria-hidden="true"></i></div><h3>Browser help</h3><p>With your permission, ZBZAI opens web pages in your browser, reads them and clicks or types for you, step by step, so routine web tasks get done while you watch.</p></div>
     <div class="card"><div class="ico"><i class="gi gi-brain lg" aria-hidden="true"></i></div><h3>Learns your style</h3><p>Teach ZBZAI your letterhead, names, formats and past documents in Knowledge, and every draft follows them. Quick drafts from templates work even with no AI at all.</p></div>
   </div>
 </div></section>
@@ -177,19 +172,19 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
   <div class="dl">
     <div class="card big">
       <img src="/assets/icon-512.png" alt="">
-      <h3 style="font-size:1.7rem">ZBZAI™ 2.0.35</h3>
-      <a class="btn main" href="/download/ZBZAI-Setup.exe" download><i class="gi gi-download" aria-hidden="true"></i>Download ZBZAI-Setup.exe (13.2 MB)</a>
-      <p class="tiny" style="margin:0">Linux, macOS or a portable copy: <a href="/download/ZBZAI-Engine.zip" download>ZBZAI-Engine.zip (800 KB)</a>, needs Python 3.9+.</p>
+      <h3 style="font-size:1.7rem">ZBZAI™ 2.0.36</h3>
+      <a class="btn main" href="/download/ZBZAI-Setup.exe" download><i class="gi gi-download" aria-hidden="true"></i>Download ZBZAI-Setup.exe (13.1 MB)</a>
+      <p class="tiny" style="margin:0">Linux, macOS or a portable copy: <a href="/download/ZBZAI-Engine.zip" download>ZBZAI-Engine.zip (793 KB)</a>, needs Python 3.9+.</p>
       <ul class="facts">
         <li><b>ZBZAI computer</b><span>Windows 10/11 PC (also Linux, macOS)</span></li>
         <li><b>Other devices</b><span>Any phone, tablet or PC browser on the same network</span></li>
         <li><b>Needs</b><span>Nothing else on Windows (Python built in)</span></li>
-        <li><b>Own brain</b><span>Free: from Settings, or the offline pack</span></li>
+        <li><b>Local model</b><span>Optional, via free Ollama</span></li>
         <li><b>Network</b><span>Any LAN or Wi-Fi, no internet</span></li>
         <li><b>Price</b><span>Free</span></li>
       </ul>
       <p class="tiny" style="margin:0">SHA-256 of ZBZAI-Setup.exe:</p>
-      <div class="sha">a64e6d6fe983acf582a0ddb1523d7115bf278c6504fef39b4647691da4ce7ea2</div>
+      <div class="sha">cdd61def7e418cf5a664d69467556a1cacee323cc1f583822d5ef5e6585f6740</div>
     </div>
     <div class="card">
       <h3>Set up in five minutes</h3>
@@ -198,10 +193,8 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
         <li>ZBZAI starts and opens in your browser. Next time, use the <b>ZBZAI</b> icon on the desktop or in the Start menu.</li>
         <li>When Windows asks about the firewall, allow <b>Private networks</b>.</li>
         <li>Open <b>Share</b> in ZBZAI: phones and tablets on the same Wi-Fi scan the QR code, and can add ZBZAI to their home screen as an app.</li>
-        <li>For ZBZAI's own offline brain: online, open <b>Settings</b> and press <b>Download the best model for this computer</b> (needs the free <a href="https://ollama.com/download/windows" target="_blank" rel="noopener">Ollama</a>). For a PC with no internet, see the offline pack below.</li>
+        <li>For a real offline AI model, run <b>GET-LOCAL-MODEL.bat</b> once while online. ZBZAI picks it up automatically.</li>
       </ol>
-      <h3 style="margin-top:18px">Offline pack: the brain on a USB stick</h3>
-      <p>For a PC with no internet: on any online PC, download <a href="/download/MAKE-OFFLINE-PACK.bat" download><b>MAKE-OFFLINE-PACK.bat</b></a> and double-click it. It builds a <b>ZBZAI-Offline</b> folder (about 3 GB) with the installer, ZBZAI's own trained brain and the engine that runs it, and checks the brain is complete. Copy the folder to the offline PC and run <b>ZBZAI-Setup.exe</b> inside it: the brain is installed too, with nothing else needed. Run without the folder, the installer simply installs ZBZAI as usual.</p>
       <p class="tiny">Online, ZBZAI also answers with ZyeemZia AI for free. PDFs work out of the box. Anyone with their own key can add Claude, ChatGPT, Gemini, DeepSeek, Groq, Mistral, Grok or OpenRouter in Settings. ZBZAI updates itself from Settings. Running a newer ZBZAI-Setup.exe also updates an installed ZBZAI and keeps everything it learned; setup even brings over what an earlier unzipped ZBZAI learned. Backups and restore are in Settings.</p>
     </div>
   </div>
@@ -229,7 +222,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:16px;
 <footer class="foot"><div class="wrap">
   <p>ZBZAI™ is made by ZyeemZia™: free, offline first, private by design.</p>
   <p><a href="https://zyeemzia.com">zyeemzia.com</a><a href="https://ai.zyeemzia.com">ZyeemZia AI</a><a href="https://academy.zyeemzia.com">Academy</a><a href="https://zbzgames.zyeemzia.com">ZBZGames™</a><a href="https://policy.zyeemzia.com">Policies</a></p>
-  <nav class="sites" aria-label="All ZyeemZia sites"><div><b>ZyeemZia</b><a href="https://zyeemzia.com">zyeemzia.com</a><a href="https://zyeem.zyeemzia.com">Zyeem Bin Zia</a><a href="https://academy.zyeemzia.com">Academy</a><a href="https://policy.zyeemzia.com">Policies</a></div><div><b>AI & play</b><a href="https://ai.zyeemzia.com">ZyeemZia AI</a><a href="https://zbzgames.zyeemzia.com">ZBZGames™</a><a href="https://zquiz.zyeemzia.com">ZQuiz</a><a href="https://zshare.zyeemzia.com">ZShare</a></div><div><b>BD MIL</b><a href="https://bdmil.zyeemzia.com">BD MIL apps</a><a href="https://bdmilabbrweb.zyeemzia.com">BD MIL Abbreviations</a><a href="https://militarysoft.zyeemzia.com">Military Software</a><a href="https://scr.zyeemzia.com">Signals Corps Reunion</a></div><div><b>Courses</b><a href="https://unpki.zyeemzia.com">UN Peacekeeping-Intelligence</a><a href="https://unmpki.zyeemzia.com">UN Military PKI</a><a href="https://unlegalsystem.zyeemzia.com">UN Legal System</a><a href="https://unbdlaw.zyeemzia.com">UN & Bangladesh Law</a><a href="https://totihl.zyeemzia.com">TOT on IHL</a></div><div><b>Certifications</b><a href="https://zaia.zyeemzia.com">ZAIA</a><a href="https://zaig.zyeemzia.com">ZAIG</a><a href="https://zcna.zyeemzia.com">ZCNA</a><a href="https://zcnp.zyeemzia.com">ZCNP</a><a href="https://zcie.zyeemzia.com">ZCIE</a><a href="https://zcie-security.zyeemzia.com">ZCIE Security</a><a href="https://zcde.zyeemzia.com">ZCDE</a><a href="https://zcss.zyeemzia.com">ZCSS</a><a href="https://zcstg.zyeemzia.com">ZCSTG</a><a href="https://zitss.zyeemzia.com">ZITSS</a><a href="https://zitil.zyeemzia.com">ZITIL</a><a href="https://zpmp.zyeemzia.com">ZPMP</a><a href="https://zepms.zyeemzia.com">ZEPMS</a><a href="https://zhrls.zyeemzia.com">ZHRLS</a><a href="https://zmls.zyeemzia.com">ZMLS</a></div><div><b>Languages</b><a href="https://learnbangla.zyeemzia.com">Learn Bangla</a><a href="https://learnfrench.zyeemzia.com">Learn French</a><a href="https://frenchpro.zyeemzia.com">French Pro</a><a href="https://learnmandarin.zyeemzia.com">Learn Mandarin</a><a href="https://quranlearnarbi.zyeemzia.com">Quran & Arabic</a></div></nav>
+  <nav class="sites" aria-label="All ZyeemZia sites"><div><b>ZyeemZia</b><a href="https://zyeemzia.com">zyeemzia.com</a><a href="https://zyeem.zyeemzia.com">Zyeem Bin Zia</a><a href="https://academy.zyeemzia.com">Academy</a><a href="https://policy.zyeemzia.com">Policies</a></div><div><b>AI & play</b><a href="https://ai.zyeemzia.com">ZyeemZia AI</a><a href="https://zbzgames.zyeemzia.com">ZBZGames™</a><a href="https://zquiz.zyeemzia.com">ZQuiz</a></div><div><b>BD MIL</b><a href="https://bdmil.zyeemzia.com">BD MIL apps</a><a href="https://bdmilabbrweb.zyeemzia.com">BD MIL Abbreviations</a><a href="https://militarysoft.zyeemzia.com">Military Software</a><a href="https://scr.zyeemzia.com">Signals Corps Reunion</a></div><div><b>Courses</b><a href="https://unpki.zyeemzia.com">UN Peacekeeping-Intelligence</a><a href="https://unmpki.zyeemzia.com">UN Military PKI</a><a href="https://unlegalsystem.zyeemzia.com">UN Legal System</a><a href="https://unbdlaw.zyeemzia.com">UN & Bangladesh Law</a><a href="https://totihl.zyeemzia.com">TOT on IHL</a></div><div><b>Certifications</b><a href="https://zaia.zyeemzia.com">ZAIA</a><a href="https://zaig.zyeemzia.com">ZAIG</a><a href="https://zcna.zyeemzia.com">ZCNA</a><a href="https://zcnp.zyeemzia.com">ZCNP</a><a href="https://zcie.zyeemzia.com">ZCIE</a><a href="https://zcie-security.zyeemzia.com">ZCIE Security</a><a href="https://zcde.zyeemzia.com">ZCDE</a><a href="https://zcss.zyeemzia.com">ZCSS</a><a href="https://zcstg.zyeemzia.com">ZCSTG</a><a href="https://zitss.zyeemzia.com">ZITSS</a><a href="https://zitil.zyeemzia.com">ZITIL</a><a href="https://zpmp.zyeemzia.com">ZPMP</a><a href="https://zepms.zyeemzia.com">ZEPMS</a><a href="https://zhrls.zyeemzia.com">ZHRLS</a><a href="https://zmls.zyeemzia.com">ZMLS</a></div><div><b>Languages</b><a href="https://learnbangla.zyeemzia.com">Learn Bangla</a><a href="https://learnfrench.zyeemzia.com">Learn French</a><a href="https://frenchpro.zyeemzia.com">French Pro</a><a href="https://learnmandarin.zyeemzia.com">Learn Mandarin</a><a href="https://quranlearnarbi.zyeemzia.com">Quran & Arabic</a></div></nav>
   <p>Copyright © ZyeemZia</p>
 </div></footer>
 <script>/* ZyeemZia house style: justified writing. Paragraphs and list text that read left-aligned are justified; centred text, headings, buttons and columns too narrow to justify cleanly stay as they are. Copyright © ZyeemZia */(function(){var S='p,li,dd,blockquote';function j(r){if(!r||!r.querySelectorAll)return;var L=r.querySelectorAll(S);for(var i=0;i<L.length;i++){var e=L[i];if(e.getAttribute('data-zj'))continue;e.setAttribute('data-zj','1');var a=getComputedStyle(e).textAlign;if(a==='start'||a==='left'||a==='-webkit-auto'){var w=e.clientWidth;if(!w||w>=280)e.style.textAlign='justify'}}}function go(){j(document);if(!window.MutationObserver)return;new MutationObserver(function(m){for(var i=0;i<m.length;i++){var N=m[i].addedNodes;for(var k=0;k<N.length;k++){var n=N[k];if(n.nodeType===1)j(n.matches&&n.matches(S)?n.parentNode:n)}}}).observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
