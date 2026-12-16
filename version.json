@@ -1,15 +1,15 @@
 {
- "version": "2.0.37",
- "notes": "ZBZAI 2.0.37: choose your brain. Settings > Local AI has a brain picker: ZBZAI's own trained brains first (marked ⭐), then the installed and stock ones, each showing its size, whether it is downloaded and whether it fits this computer. Download any of them, press Use, or leave it on Automatic. Automatic now prefers ZBZAI's own trained brain whenever it fits. Everything you taught is kept.",
+ "version": "2.0.38",
+ "notes": "ZBZAI 2.0.38: a cleaner brain picker: only ZBZAI's own brains and the standard ones, with ZBZAI's trained brain marked ⭐. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "2243c85b82a599c84c72f121f264b9f7b9abd99e55a62bdfbaaff3f9394e5480",
- "size_zbzai": 2152067,
+ "sha256_zbzai": "f06acf6254398ae46fac347a6ffc64ce72fbb509ca8161ffd1944017b4e1f259",
+ "size_zbzai": 2152196,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "9f9d866447b92ef31e36d87d86074974848ef1041c44642eda4ba3bd933922d7",
+ "sha256_zbzai_portable": "8f8cf6ae275302669f2b7ad795aa8c887f5a27386a53a609998e36222cf32234",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "1125290392a8cec064875e7787e064d94a15608aa8575b77e2b8b421b5c95cf5",
- "size": 2152349,
+ "sha256": "85e722a2932bf9bde51c6df8d2cf5935217d654260d87f40d57378591dfcca1a",
+ "size": 2152478,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "74c26c3ca8c8d88f22292708affde4064e1cd993e246f169df1cc74d19f36911",
+ "sha256_portable": "e27051af9b7b88de57f5391447c46372aa4f92503ecdc77b682542310c6a78e1",
  "copyright": "Copyright © ZyeemZia"
 }
