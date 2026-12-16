@@ -1,15 +1,15 @@
 {
- "version": "2.0.34",
- "notes": "ZBZAI 2.0.34: Knows GIS and modern ArcGIS: maps, coordinate systems (including Bangladesh), terrain and satellite analysis, field data apps and more, and GIS answers come with real example pictures. Pictures from Wikipedia and Wikimedia Commons load reliably again.",
+ "version": "2.0.35",
+ "notes": "ZBZAI 2.0.35: Asking for several military abbreviations at once (for example Brigade, Headquarters and Commanding Officer) now gives exact answers instantly from the BD MIL abbreviation list, and the GIS knowledge is no longer stored twice.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "916f10cee7fdb90fa93964c327c8a550764683fbc4e8e60522bc7e28fb2c36a6",
- "size_zbzai": 2182531,
+ "sha256_zbzai": "29c7a5d8e8a57296a947fa97112291e3368152ce756c0945b33c852684b2a4f6",
+ "size_zbzai": 2170978,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "bbeee47620a1d9830b9967e52e7e348a147785910e97190332a6d6e5598e99df",
+ "sha256_zbzai_portable": "5419a4a8a7a6ff35861e3dc33b67189dd425870cda58ac604bd952aa501301fa",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "abda3c0334ab3099944ae1e5dc55129e61128eb4fd8075da2f7ca587455fcee3",
- "size": 2182801,
+ "sha256": "5a94bb82fc3b7634446953c30116589c17bda2c732feab06af63e8648e01b3ad",
+ "size": 2171256,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "6a15558f176417cd84881ddca4dd861fee149c6491c797d0ea44c1a1038326f2",
+ "sha256_portable": "2a62e3bc6f936581118139495395287e1638dc6c0937305e36ea2a4b0d258a25",
  "copyright": "Copyright © ZyeemZia"
 }
