@@ -1,15 +1,15 @@
 {
- "version": "2.0.33",
- "notes": "ZBZAI 2.0.33: Smoother install, update and uninstall: ZBZAI always appears in Apps and Control Panel and repairs its entry by itself, setup always updates the copy you already have instead of making a second one, and updates are accepted only with a verified fingerprint. Everything you taught is kept.",
+ "version": "2.0.34",
+ "notes": "ZBZAI 2.0.34: Knows GIS and modern ArcGIS: maps, coordinate systems (including Bangladesh), terrain and satellite analysis, field data apps and more, and GIS answers come with real example pictures. Pictures from Wikipedia and Wikimedia Commons load reliably again.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "3e50ab9d5745888e1fd591a261fdec56d1727615c83478127e5b2efcc81e91a5",
- "size_zbzai": 2150546,
+ "sha256_zbzai": "916f10cee7fdb90fa93964c327c8a550764683fbc4e8e60522bc7e28fb2c36a6",
+ "size_zbzai": 2182531,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "eb4d12a5f7819cc4a48688fca2fcdf18cc7cac08e0d1f2c942411a968c6a67ec",
+ "sha256_zbzai_portable": "bbeee47620a1d9830b9967e52e7e348a147785910e97190332a6d6e5598e99df",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "f458d64211fe57276fe080c2a8a95ffbab8ab0f3a946a995cd8fddf011512947",
- "size": 2150832,
+ "sha256": "abda3c0334ab3099944ae1e5dc55129e61128eb4fd8075da2f7ca587455fcee3",
+ "size": 2182801,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "f97e9ad7564b44c20edfb0ef0400c8dac5971c54dc68b40e7a0a244822d34073",
+ "sha256_portable": "6a15558f176417cd84881ddca4dd861fee149c6491c797d0ea44c1a1038326f2",
  "copyright": "Copyright © ZyeemZia"
 }
