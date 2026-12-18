@@ -1,15 +1,15 @@
 {
- "version": "3.0.1",
- "notes": "ZBZAI 3.0.1: a moving 3D background (on or off in Settings, Appearance), plainer names everywhere (ZyeemZia engine and ZyeemZia brain), a brain choice in setup (with the brain, without it, or downloaded on first start), the engine now arrives together with the brain so nothing else needs installing, and Settings tells you when a newer trained brain is ready. Everything you taught is kept.",
+ "version": "3.0.2",
+ "notes": "ZBZAI 3.0.2: it now keeps good answers from an online brain for offline use, labelled \"Learned online\" and never ahead of your own notes (on or off in Settings), and the brain is named the ZBZAI brain everywhere. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "9f1c02ae77d1cb51d1a3df9b29e793ae34b26f8766eb27732ce3b19e5ec59248",
- "size_zbzai": 2238544,
+ "sha256_zbzai": "f334cf8e55856b33f8afffb8c5cd1a42539a4a55c01e280a04ac5ab6335114bf",
+ "size_zbzai": 2251977,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "5203997aa69016cf04287b5a86056f91bba25a037ea9356e60d37900fac202a0",
+ "sha256_zbzai_portable": "ee0f3864abe07771ee3c1da9408d041c927248a92e8371b8c426c19c14af0ad7",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "776e90655aaef41318b646117605e03d8d6d8fb0d17057c46054fea9e6b0782a",
- "size": 2238822,
+ "sha256": "4cf21514e15240648326476482f2477d23094fca65b1362fd6a39e3d1c8af731",
+ "size": 2252255,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "790e1ba048ba5f7a0a2c7974a5c6372c3f603b56caa13d1cb46915b7b925f6dc",
+ "sha256_portable": "29d627ecc027f85a62db70ddd378eaa479ea5eab1b6d8028736cdf6cf99ab0bb",
  "copyright": "Copyright © ZyeemZia"
 }

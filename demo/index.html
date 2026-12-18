@@ -356,8 +356,8 @@
       <label>Name <input id="sName"></label>
       <label>Brain
         <select id="sBrain">
-          <option value="auto">Auto (free): local model, then ZyeemZia AI online, then vault</option>
-          <option value="local">Local model only (offline, free)</option>
+          <option value="auto">Auto (free): ZBZAI brain on this computer, then ZyeemZia AI online, then vault</option>
+          <option value="local">ZBZAI brain only (offline, free)</option>
           <option value="online">ZyeemZia AI online (free, needs internet)</option>
           <option value="vault">Knowledge vault only (no model, free)</option>
           <optgroup label="Optional: with your own key">
@@ -374,12 +374,14 @@
         <p class="muted small">Runs on the built-in ZyeemZia engine, and also finds any compatible local AI server by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
         <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
-        <p class="muted small">Not needed: ZBZAI is free with its local model and ZyeemZia AI online. Each service bills or limits your own key; Gemini and Groq have free tiers. Keys stay on the ZBZAI computer. Paste a key, pick that brain above and save; a brain with a key also answers when the chosen one cannot. Type a dash (-) to remove a saved key.</p>
+        <p class="muted small">Not needed: ZBZAI is free with the ZBZAI brain and ZyeemZia AI online. Each service bills or limits your own key; Gemini and Groq have free tiers. Keys stay on the ZBZAI computer. Paste a key, pick that brain above and save; a brain with a key also answers when the chosen one cannot. Type a dash (-) to remove a saved key.</p>
         <div id="sProv" class="prov"></div>
       </details>
       <label class="check"><input type="checkbox" id="sOpen"> Anyone on the network can teach ZBZAI</label>
       <label class="check"><input type="checkbox" id="sLib"> Keep the ZyeemZia knowledge library for offline answers <span class="muted" id="sLibInfo"></span></label>
       <label class="check"><input type="checkbox" id="sWeb"> Look recent things up on the internet, and keep what is found in the knowledge vault</label>
+      <label class="check"><input type="checkbox" id="sLearn"> Keep good answers from an online brain for offline use later. They are labelled "Learned online" and never outrank your own notes</label>
+      <div class="row"><span class="muted small" id="sLearnInfo"></span><button type="button" class="ghost" id="sLearnForget">Forget all learned answers</button></div>
       <button class="primary" id="sSave">Save settings</button>
       <p class="msg" id="sMsg" role="status"></p>
       <div class="info" id="sInfo"></div>
@@ -433,9 +435,9 @@
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
 <script src="bg3d.js?v=1d2b52c9f2" data-mode="net"></script>
-<script src="seed.js?v=e1d027da02"></script>
+<script src="seed.js?v=f390147766"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=883fbf0537"></script>
+<script src="app.js?v=20e4a70dfa"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
 <script src="writing.js?v=6a93170334"></script>
