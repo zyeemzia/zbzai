@@ -1,15 +1,15 @@
 {
- "version": "3.0.4",
- "notes": "ZBZAI 3.0.4: drop files or a whole folder anywhere on the window to attach them, drop on the Knowledge page to teach them, and a new \"Add a whole folder\" entry in the attach menu. Everything you taught is kept.",
+ "version": "3.0.5",
+ "notes": "ZBZAI 3.0.5: better answers when no brain is connected, \"Make music\" now always gives a playable file, Bangla titles are kept in download names, and a clear message when the free picture maker has finished for the day. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "3bc0125aac4f2c7a664236309fba8a564c39d9fd348c3e64b8dc8afd01674528",
- "size_zbzai": 2278533,
+ "sha256_zbzai": "10d1d48e63070593d2779d49acec442600d11b910aaa15f336ca275a4088597b",
+ "size_zbzai": 2278858,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "b2d3fdf9aa48cb778cde497539dfadc563dfe3c979111cd5a87ac190fe80ab21",
+ "sha256_zbzai_portable": "9bcf6087292f1f41971220adf9897fa8f37e7e6ba80a76afd67c297a3cc788f0",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "5e08ff9d662462cedb2259c139091d935486e00778c2c6c68ee57def9b6707bc",
- "size": 2278807,
+ "sha256": "78fb843ae23326e994183a516afc21686b405ac807ad89517d6d30562e724b83",
+ "size": 2279132,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "4185ec2c30f3d7403e40d74a74b84f8ddbdf35a6e388aa9cd29abdc80705f00c",
+ "sha256_portable": "f5b112a898ddfebb930eeb4e8f04deeb9b09ccf6b53fec3a1adc45f17b2a3e83",
  "copyright": "Copyright © ZyeemZia"
 }
