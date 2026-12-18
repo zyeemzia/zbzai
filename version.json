@@ -1,15 +1,15 @@
 {
- "version": "2.0.39",
- "notes": "ZBZAI: answers from the offline brain are now checked before you see them. An everyday short form such as VAT, TCP or EU keeps its ordinary meaning and is never given a made-up one; a quote is shown only when the exact words are in the notes and belong to the answer; an empty answer is asked for again by itself; and the built-in engine answers more steadily. Everything you taught is kept.",
+ "version": "3.0.0",
+ "notes": "ZBZAI 3.0.0: Kimi (Moonshot) joins the optional brains you can use with your own key, in Settings. This release also carries the answer check for the offline brain (everyday short forms keep their ordinary meaning, quotes are shown only when they are really in the notes, empty answers are asked again) and a newly trained ZBZAI brain. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "270715ca154cfbf13144fcc052365e3222a3f1023f7631a2153d83677c1b1c99",
- "size_zbzai": 2206489,
+ "sha256_zbzai": "054acc42a595d146896f1bef440a89e2a381b35339127bf34cfa5cb1c6ffdf3a",
+ "size_zbzai": 2206760,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "8029bdecad86306cf64bcf423d2de308c7be5f37cb8de0f711a718224700a215",
+ "sha256_zbzai_portable": "10fded6cf78531bef45295e96a0cd88fff9cb8083592e6fcb01ddbbf78d4d3cd",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "9f780964af3573f4f59ce55f70b7f88b6828d085a301b4181b17b5b31e357943",
- "size": 2206771,
+ "sha256": "cf24f80de3f02e46d5e99950831863339556ae33062ac7f3c47fa474cdb43e35",
+ "size": 2207042,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "769c27225cf0f191cb9eb43fcf4f5f3efaaaac356b44ffbd258e826aace54ba6",
+ "sha256_portable": "2af01335cec0874cd82e1c4d4a3a5fb40c7e6647112adef125c8edee8076ad63",
  "copyright": "Copyright © ZyeemZia"
 }
