@@ -389,3 +389,12 @@ button.busy { pointer-events: none; opacity: .82; }
 button.busy::after { content: ''; display: inline-block; width: .85em; height: .85em; margin-left: .5em; vertical-align: -.12em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: zzturn .7s linear infinite; }
 @keyframes zzturn { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { #zzBusy.on { animation: none; background-size: 100% 100%; } button.busy::after { animation: none; } }
+
+/* Readable on any background: the Coworkers heading, its intro and the list titles get their own panel
+   (they used to sit straight on the page's pattern and moving background). */
+.cw-head { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; }
+.cw-head .muted { color: var(--ink2); }
+.cw-h { width: fit-content; max-width: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; color: var(--ink); }
+#cwGrid > p.muted, .cw-list > p.muted { width: fit-content; background: var(--panel); border-radius: 12px; padding: 8px 12px; color: var(--ink2); }
+/* an icon inside a filled button takes the button's own text colour, so it never fades into the fill */
+button.primary .gi, .btn.primary .gi, a.primary .gi { background: currentColor; }

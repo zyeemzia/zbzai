@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#070a17">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ZBZAI"><meta name="application-name" content="ZBZAI">
-<link rel="stylesheet" href="app.css?v=73bd9e6145">
+<link rel="stylesheet" href="app.css?v=f7bf08aad1">
 <link rel="stylesheet" href="icons.css?v=ecd94c9d37">
 </head>
 <body>
@@ -392,7 +392,10 @@
       <h2>Appearance <small>this device</small></h2>
       <div class="opts">
         <label>Theme <select id="aTheme"><option value="auto">Auto (follow device)</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
-        <label>Moving 3D background <select id="aBg3d"><option value="on">On</option><option value="off">Off</option></select></label>
+        <label>Moving 3D background <select id="aBg3d" data-bg="on"><option value="on">On</option><option value="off">Off</option></select></label>
+        <label>3D style <select id="aBgStyle" data-bg="style"><option value="net">Thinking network</option><option value="globe">Turning globe</option></select></label>
+        <label>3D speed <select id="aBgSpeed" data-bg="speed"><option value="calm">Calm</option><option value="normal">Normal</option><option value="lively">Lively</option></select></label>
+        <label>3D strength <select id="aBgStrength" data-bg="strength"><option value="soft">Soft</option><option value="normal">Normal</option><option value="bright">Bright</option></select></label>
         <label>Accent <select id="aAccent"><option value="gold">Royal gold</option><option value="ocean">Ocean blue</option><option value="emerald">Emerald</option><option value="rose">Rose</option><option value="violet">Violet</option></select></label>
         <label>Text size <select id="aSize"><option value="14">Small</option><option value="15">Normal</option><option value="17">Large</option><option value="19">Extra large</option></select></label>
         <label>Voice typing language <select id="aVoice"><option value="">Device language</option><option value="bn-BD">Bangla</option><option value="en-US">English</option><option value="ar-SA">Arabic</option><option value="hi-IN">Hindi</option><option value="fr-FR">French</option></select></label>
@@ -436,11 +439,12 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="bg3d.js?v=1d2b52c9f2" data-mode="net"></script>
+<script src="bg3d.js?v=1144df256a" data-mode="net"></script>
+<script src="progress.js?v=6936aec743"></script>
 <script src="dropzone.js?v=3b1c4c94fa"></script>
-<script src="seed.js?v=60b71f9e82"></script>
+<script src="seed.js?v=2c92d1e782"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=e6402433f2"></script>
+<script src="app.js?v=0ea7616b0c"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=412714961b"></script>
 <script src="writing.js?v=6a93170334"></script>

@@ -1,15 +1,15 @@
 {
- "version": "3.0.5",
- "notes": "ZBZAI 3.0.5: better answers when no brain is connected, \"Make music\" now always gives a playable file, Bangla titles are kept in download names, and a clear message when the free picture maker has finished for the day. Everything you taught is kept.",
+ "version": "3.0.6",
+ "notes": "ZBZAI 3.0.6: the moving 3D background can now be set in Settings > Appearance (style, speed and three gentle strengths: Soft, Normal, Bright); a progress card shows the percentage, size and time left for a brain download, large files and teaching several files, and can be dragged anywhere; and the Coworkers page is easier to read. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "10d1d48e63070593d2779d49acec442600d11b910aaa15f336ca275a4088597b",
- "size_zbzai": 2278858,
+ "sha256_zbzai": "3b028d921a814507fdcfa81ebdd2b23113f21617e8fdb19782421942926fce2d",
+ "size_zbzai": 2295704,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "9bcf6087292f1f41971220adf9897fa8f37e7e6ba80a76afd67c297a3cc788f0",
+ "sha256_zbzai_portable": "0a37ad94c29cd81e66b05929c6ef743651e41f2390505fb671b062bd2fa407cf",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "78fb843ae23326e994183a516afc21686b405ac807ad89517d6d30562e724b83",
- "size": 2279132,
+ "sha256": "bc7a4161fc0e3433517e51fc6cf58c3170949b66c89fec6821cf0c43823517bd",
+ "size": 2295974,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "f5b112a898ddfebb930eeb4e8f04deeb9b09ccf6b53fec3a1adc45f17b2a3e83",
+ "sha256_portable": "f9f422d6fbd40c14bfdd799d25dcfc8f63c06517898e02f32870a65b42dadec1",
  "copyright": "Copyright © ZyeemZia"
 }
