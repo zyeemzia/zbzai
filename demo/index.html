@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#070a17">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ZBZAI"><meta name="application-name" content="ZBZAI">
-<link rel="stylesheet" href="app.css?v=b4f03b7252">
+<link rel="stylesheet" href="app.css?v=73bd9e6145">
 <link rel="stylesheet" href="icons.css?v=ecd94c9d37">
 </head>
 <body>
@@ -341,7 +341,7 @@
         <button type="button" data-os="ios" aria-pressed="false">iPhone and iPad</button>
         <button type="button" data-os="pc" aria-pressed="false">Windows and Mac</button>
       </div>
-      <ol class="steps os-steps" data-for="android"><li>Open the ZBZAI address in <b>Chrome</b> (scan the code above).</li><li>Tap the <b>⋮</b> menu, then <b>Add to Home screen</b> (or <b>Install app</b>).</li><li>Tap <b>Add</b>. ZBZAI appears with its gold icon.</li></ol>
+      <ol class="steps os-steps" data-for="android"><li>Open the ZBZAI address in <b>Chrome</b> (scan the code above).</li><li>Tap the <b>⋮</b> menu, then <b>Add to Home screen</b> (or <b>Install app</b>).</li><li>Tap <b>Add</b>. ZBZAI appears with its gold icon.</li><li class="muted small" style="list-style:none">Why three taps: a phone offers its one-tap <b>Install</b> button only on a secure (https) web address. A private network address is not one, so the phone asks for these taps instead. The result is the same app icon.</li></ol>
       <ol class="steps os-steps" data-for="ios" hidden><li>Open the ZBZAI address in <b>Safari</b> (scan the code above).</li><li>Tap the <b>Share</b> button, then <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>. ZBZAI appears with its gold icon.</li></ol>
       <ol class="steps os-steps" data-for="pc" hidden><li>On this ZBZAI computer, open ZBZAI in <b>Edge</b> or <b>Chrome</b> and press <b>Install ZBZAI on this device</b> above, or the install icon in the address bar.</li><li>On another computer, open the ZBZAI address, then the browser menu: <b>Apps</b> or <b>Cast, save and share</b>, then <b>Install</b> or <b>Create shortcut</b> (tick <i>Open as window</i>).</li></ol>
     </div>
@@ -371,7 +371,7 @@
       <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
         <label>Brain <select id="sBrainPick"><option value="">Automatic: the best brain for this computer</option></select></label>
         <div class="row"><button type="button" class="ghost" id="sBrainUse">Use this brain</button><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download</button><span class="muted small" id="sLocalPullMsg"></span></div>
-        <p class="muted small">Runs on the built-in ZyeemZia engine, and also finds any compatible local AI server by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
+        <p class="muted small">Runs on the built-in ZyeemZia engine, and also finds any compatible local AI server by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs a brain server and the admin PIN.</p>
         <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
         <p class="muted small">Not needed: ZBZAI is free with the ZBZAI brain and ZyeemZia AI online. Each service bills or limits your own key; Gemini and Groq have free tiers. Keys stay on the ZBZAI computer. Paste a key, pick that brain above and save; a brain with a key also answers when the chosen one cannot. Type a dash (-) to remove a saved key.</p>
@@ -383,7 +383,7 @@
       <label class="check"><input type="checkbox" id="sLearn"> Keep good answers from an online brain for offline use later. They are labelled "Learned online" and never outrank your own notes</label>
       <div class="row"><span class="muted small" id="sLearnInfo"></span><button type="button" class="ghost" id="sLearnForget">Forget all learned answers</button></div>
       <button class="primary" id="sSave">Save settings</button>
-      <p class="msg" id="sMsg" role="status"></p>
+      <p class="msg" id="setMsg" role="status"></p>
       <div class="info" id="sInfo"></div>
     </div>
     <div class="card" style="margin-top:16px">
@@ -407,7 +407,7 @@
       <ul class="docs" id="bItems"></ul>
       <h3 style="margin:16px 0 4px">Merge other backups into the vault</h3>
       <p class="muted small">Add the knowledge from another person's or organisation's ZBZAI or BDMAI backup beside yours. Nothing of yours is replaced, documents already known are skipped, their chats and settings are never read, and each merged pack can be removed again.</p>
-      <div class="row"><label class="file"><i class="gi gi-up" aria-hidden="true"></i>Merge a backup<input type="file" id="mFile" accept=".zip" multiple></label><button type="button" class="ghost" id="mList"><i class="gi gi-refresh" aria-hidden="true"></i>Show merged packs</button></div>
+      <div class="row"><label class="file"><i class="gi gi-up" aria-hidden="true"></i>Merge a backup<input type="file" id="mFile" accept=".zip" multiple></label><button type="button" class="ghost" id="mergeList"><i class="gi gi-refresh" aria-hidden="true"></i>Show merged packs</button></div>
       <ul class="docs" id="mItems"></ul>
       <details class="adv"><summary>Reset options</summary>
         <p class="muted small">A safety backup is always made first, so every reset can be undone with Restore.</p>
@@ -435,11 +435,11 @@
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
 <script src="bg3d.js?v=1d2b52c9f2" data-mode="net"></script>
-<script src="seed.js?v=f390147766"></script>
+<script src="seed.js?v=4ac8316b87"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=20e4a70dfa"></script>
+<script src="app.js?v=4819e9050e"></script>
 <script src="panels.js?v=3d5a72efba"></script>
-<script src="studio.js?v=7a01ef7532"></script>
+<script src="studio.js?v=412714961b"></script>
 <script src="writing.js?v=6a93170334"></script>
 <script src="duet.js"></script>
 <script src="personal.js"></script>

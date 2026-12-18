@@ -1,15 +1,15 @@
 {
- "version": "3.0.2",
- "notes": "ZBZAI 3.0.2: it now keeps good answers from an online brain for offline use, labelled \"Learned online\" and never ahead of your own notes (on or off in Settings), and the brain is named the ZBZAI brain everywhere. Everything you taught is kept.",
+ "version": "3.0.3",
+ "notes": "ZBZAI 3.0.3: Save settings now shows its answer under the button and saves at once, the app opens quickly even with no brain installed, wide screen widens the answers too, a loading bar and a spinner show when something takes time, and answers come in the language of the question. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "f334cf8e55856b33f8afffb8c5cd1a42539a4a55c01e280a04ac5ab6335114bf",
- "size_zbzai": 2251977,
+ "sha256_zbzai": "b9031e0107e2e481ed4f99bece0f375b7b659fab9aa4c6fbf7e2c64176d325c1",
+ "size_zbzai": 2270244,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "ee0f3864abe07771ee3c1da9408d041c927248a92e8371b8c426c19c14af0ad7",
+ "sha256_zbzai_portable": "363e035a61e3cb140172e5908e6918aabf650ee245f72c4199f91a61099b4d73",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "4cf21514e15240648326476482f2477d23094fca65b1362fd6a39e3d1c8af731",
- "size": 2252255,
+ "sha256": "3590f1f6b5890d7b83877b932332f165655fb4659dc1ab0f867e906748a0f2a2",
+ "size": 2270522,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "29d627ecc027f85a62db70ddd378eaa479ea5eab1b6d8028736cdf6cf99ab0bb",
+ "sha256_portable": "9026b57bac9cd736b0d107599149616f699e8b4bccdf95a80ec7ea56ff23ca9f",
  "copyright": "Copyright © ZyeemZia"
 }
