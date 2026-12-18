@@ -1,15 +1,15 @@
 {
- "version": "2.0.38",
- "notes": "ZBZAI 2.0.38: a cleaner brain picker: only ZBZAI's own brains and the standard ones, with ZBZAI's trained brain marked ⭐. Everything you taught is kept.",
+ "version": "2.0.39",
+ "notes": "ZBZAI: answers from the offline brain are now checked before you see them. An everyday short form such as VAT, TCP or EU keeps its ordinary meaning and is never given a made-up one; a quote is shown only when the exact words are in the notes and belong to the answer; an empty answer is asked for again by itself; and the built-in engine answers more steadily. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "f06acf6254398ae46fac347a6ffc64ce72fbb509ca8161ffd1944017b4e1f259",
- "size_zbzai": 2152196,
+ "sha256_zbzai": "270715ca154cfbf13144fcc052365e3222a3f1023f7631a2153d83677c1b1c99",
+ "size_zbzai": 2206489,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "8f8cf6ae275302669f2b7ad795aa8c887f5a27386a53a609998e36222cf32234",
+ "sha256_zbzai_portable": "8029bdecad86306cf64bcf423d2de308c7be5f37cb8de0f711a718224700a215",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "85e722a2932bf9bde51c6df8d2cf5935217d654260d87f40d57378591dfcca1a",
- "size": 2152478,
+ "sha256": "9f780964af3573f4f59ce55f70b7f88b6828d085a301b4181b17b5b31e357943",
+ "size": 2206771,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "e27051af9b7b88de57f5391447c46372aa4f92503ecdc77b682542310c6a78e1",
+ "sha256_portable": "769c27225cf0f191cb9eb43fcf4f5f3efaaaac356b44ffbd258e826aace54ba6",
  "copyright": "Copyright © ZyeemZia"
 }
