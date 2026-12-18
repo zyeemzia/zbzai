@@ -55,12 +55,14 @@
         <button type="button" role="menuitem" data-m="new"><i class="gi gi-chat" aria-hidden="true"></i>New chat</button>
         <button type="button" role="menuitem" data-m="past"><i class="gi gi-history" aria-hidden="true"></i>Past chats</button>
         <button type="button" role="menuitem" data-m="file"><i class="gi gi-clip" aria-hidden="true"></i>Add files (Word, Excel, PowerPoint, PDF and more)</button>
+        <button type="button" role="menuitem" data-m="folder"><i class="gi gi-folder" aria-hidden="true"></i>Add a whole folder</button>
         <button type="button" role="menuitem" data-m="save"><i class="gi gi-download" aria-hidden="true"></i>Save this chat</button>
         <label class="mrow"><i class="gi gi-pen" aria-hidden="true"></i>Answers <select id="style" aria-label="Answer length"><option value="short">Short</option><option value="balanced">Balanced</option><option value="detailed">Detailed</option></select></label>
         <label class="mrow check"><input type="checkbox" id="acOn"> Fix spelling as I type</label>
         <label class="mrow check" title="Reads an encyclopedia, published studies and the news, then answers as a report with numbered sources"><input type="checkbox" id="research"> Research: read many sources and cite them</label>
         <button type="button" role="menuitem" data-m="keys"><i class="gi gi-spark" aria-hidden="true"></i>Keyboard shortcuts</button>
       </div>
+      <input type="file" id="askFolder" hidden multiple webkitdirectory>
       <input type="file" id="askFile" hidden multiple accept=".txt,.md,.csv,.tsv,.json,.html,.htm,.xml,.yaml,.yml,.log,.rtf,.docx,.doc,.odt,.xlsx,.xls,.ods,.pptx,.ppt,.odp,.pdf,.epub,.py,.js,.ts,.java,.c,.cpp,.cs,.go,.php,.sql,.css,.srt,.vtt,image/*,audio/*,video/*"><input type="file" id="foldFiles" multiple hidden>
       <textarea id="input" rows="1" placeholder="Message ZBZAI…" aria-label="Your message" spellcheck="true" autocorrect="on" autocapitalize="sentences"></textarea>
       <button type="button" id="mic" class="tool" hidden aria-label="Speak your message" title="Voice typing"><i class="gi gi-mic" aria-hidden="true"></i></button>
@@ -435,9 +437,10 @@
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
 <script src="bg3d.js?v=1d2b52c9f2" data-mode="net"></script>
-<script src="seed.js?v=4ac8316b87"></script>
+<script src="dropzone.js?v=3b1c4c94fa"></script>
+<script src="seed.js?v=eeee7564b9"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=4819e9050e"></script>
+<script src="app.js?v=e6402433f2"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=412714961b"></script>
 <script src="writing.js?v=6a93170334"></script>

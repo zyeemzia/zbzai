@@ -1,15 +1,15 @@
 {
- "version": "3.0.3",
- "notes": "ZBZAI 3.0.3: Save settings now shows its answer under the button and saves at once, the app opens quickly even with no brain installed, wide screen widens the answers too, a loading bar and a spinner show when something takes time, and answers come in the language of the question. Everything you taught is kept.",
+ "version": "3.0.4",
+ "notes": "ZBZAI 3.0.4: drop files or a whole folder anywhere on the window to attach them, drop on the Knowledge page to teach them, and a new \"Add a whole folder\" entry in the attach menu. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "b9031e0107e2e481ed4f99bece0f375b7b659fab9aa4c6fbf7e2c64176d325c1",
- "size_zbzai": 2270244,
+ "sha256_zbzai": "3bc0125aac4f2c7a664236309fba8a564c39d9fd348c3e64b8dc8afd01674528",
+ "size_zbzai": 2278533,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "363e035a61e3cb140172e5908e6918aabf650ee245f72c4199f91a61099b4d73",
+ "sha256_zbzai_portable": "b2d3fdf9aa48cb778cde497539dfadc563dfe3c979111cd5a87ac190fe80ab21",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "3590f1f6b5890d7b83877b932332f165655fb4659dc1ab0f867e906748a0f2a2",
- "size": 2270522,
+ "sha256": "5e08ff9d662462cedb2259c139091d935486e00778c2c6c68ee57def9b6707bc",
+ "size": 2278807,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "9026b57bac9cd736b0d107599149616f699e8b4bccdf95a80ec7ea56ff23ca9f",
+ "sha256_portable": "4185ec2c30f3d7403e40d74a74b84f8ddbdf35a6e388aa9cd29abdc80705f00c",
  "copyright": "Copyright © ZyeemZia"
 }
