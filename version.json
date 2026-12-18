@@ -1,15 +1,15 @@
 {
- "version": "3.0.0",
- "notes": "ZBZAI 3.0.0: Kimi (Moonshot) joins the optional brains you can use with your own key, in Settings. This release also carries the answer check for the offline brain (everyday short forms keep their ordinary meaning, quotes are shown only when they are really in the notes, empty answers are asked again) and a newly trained ZBZAI brain. Everything you taught is kept.",
+ "version": "3.0.1",
+ "notes": "ZBZAI 3.0.1: a moving 3D background (on or off in Settings, Appearance), plainer names everywhere (ZyeemZia engine and ZyeemZia brain), a brain choice in setup (with the brain, without it, or downloaded on first start), the engine now arrives together with the brain so nothing else needs installing, and Settings tells you when a newer trained brain is ready. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "054acc42a595d146896f1bef440a89e2a381b35339127bf34cfa5cb1c6ffdf3a",
- "size_zbzai": 2206760,
+ "sha256_zbzai": "9f1c02ae77d1cb51d1a3df9b29e793ae34b26f8766eb27732ce3b19e5ec59248",
+ "size_zbzai": 2238544,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "10fded6cf78531bef45295e96a0cd88fff9cb8083592e6fcb01ddbbf78d4d3cd",
+ "sha256_zbzai_portable": "5203997aa69016cf04287b5a86056f91bba25a037ea9356e60d37900fac202a0",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "cf24f80de3f02e46d5e99950831863339556ae33062ac7f3c47fa474cdb43e35",
- "size": 2207042,
+ "sha256": "776e90655aaef41318b646117605e03d8d6d8fb0d17057c46054fea9e6b0782a",
+ "size": 2238822,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "2af01335cec0874cd82e1c4d4a3a5fb40c7e6647112adef125c8edee8076ad63",
+ "sha256_portable": "790e1ba048ba5f7a0a2c7974a5c6372c3f603b56caa13d1cb46915b7b925f6dc",
  "copyright": "Copyright © ZyeemZia"
 }

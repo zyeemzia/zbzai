@@ -365,13 +365,13 @@
           </optgroup>
         </select>
       </label>
-      <label>Local model (Ollama) <input id="sModel" placeholder="empty = first installed model"></label>
+      <label>Brain name (advanced) <input id="sModel" placeholder="empty = automatic"></label>
       <label>Answer speed <select id="sSpeed"><option value="auto">Smart shift: fast for quick questions, deep thinking when asked why, compare or plan</option><option value="fast">Always fast (older PCs)</option><option value="deep">Always think deeply (strong PCs)</option></select></label>
-      <label>Ollama address <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
+      <label>Brain server address (advanced) <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
       <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
         <label>Brain <select id="sBrainPick"><option value="">Automatic: the best brain for this computer</option></select></label>
         <div class="row"><button type="button" class="ghost" id="sBrainUse">Use this brain</button><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download</button><span class="muted small" id="sLocalPullMsg"></span></div>
-        <p class="muted small">Works with any free local AI server: Ollama, LM Studio, llama.cpp, Jan, vLLM or NVIDIA NIM, found by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
+        <p class="muted small">Runs on the built-in ZyeemZia engine, and also finds any compatible local AI server by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs Ollama and the admin PIN.</p>
         <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
         <p class="muted small">Not needed: ZBZAI is free with its local model and ZyeemZia AI online. Each service bills or limits your own key; Gemini and Groq have free tiers. Keys stay on the ZBZAI computer. Paste a key, pick that brain above and save; a brain with a key also answers when the chosen one cannot. Type a dash (-) to remove a saved key.</p>
@@ -388,6 +388,7 @@
       <h2>Appearance <small>this device</small></h2>
       <div class="opts">
         <label>Theme <select id="aTheme"><option value="auto">Auto (follow device)</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+        <label>Moving 3D background <select id="aBg3d"><option value="on">On</option><option value="off">Off</option></select></label>
         <label>Accent <select id="aAccent"><option value="gold">Royal gold</option><option value="ocean">Ocean blue</option><option value="emerald">Emerald</option><option value="rose">Rose</option><option value="violet">Violet</option></select></label>
         <label>Text size <select id="aSize"><option value="14">Small</option><option value="15">Normal</option><option value="17">Large</option><option value="19">Extra large</option></select></label>
         <label>Voice typing language <select id="aVoice"><option value="">Device language</option><option value="bn-BD">Bangla</option><option value="en-US">English</option><option value="ar-SA">Arabic</option><option value="hi-IN">Hindi</option><option value="fr-FR">French</option></select></label>
@@ -431,9 +432,10 @@
 <script src="qr.js?v=4e6d37b618"></script>
 <script src="plot.js"></script>
 <script src="codebox.js?v=3ddf181fc8"></script>
-<script src="seed.js?v=b6d0e95b05"></script>
+<script src="bg3d.js?v=1d2b52c9f2" data-mode="net"></script>
+<script src="seed.js?v=e1d027da02"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=1251e0b051"></script>
+<script src="app.js?v=883fbf0537"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=7a01ef7532"></script>
 <script src="writing.js?v=6a93170334"></script>
