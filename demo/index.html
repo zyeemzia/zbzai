@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#070a17">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ZBZAI"><meta name="application-name" content="ZBZAI">
-<link rel="stylesheet" href="app.css?v=f7bf08aad1">
+<link rel="stylesheet" href="app.css?v=f2a135585e">
 <link rel="stylesheet" href="icons.css?v=ecd94c9d37">
 </head>
 <body>
@@ -371,8 +371,11 @@
       <label>Answer speed <select id="sSpeed"><option value="auto">Smart shift: fast for quick questions, deep thinking when asked why, compare or plan</option><option value="fast">Always fast (older PCs)</option><option value="deep">Always think deeply (strong PCs)</option></select></label>
       <label>Brain server address (advanced) <input id="sOllama" placeholder="http://127.0.0.1:11434"></label>
       <div class="card sub" id="sLocal"><h3 style="margin:0 0 6px">Local AI on this computer</h3><p class="muted small" id="sLocalHw">Checking this computer…</p><p class="small" id="sLocalUse"></p>
-        <label>Brain <select id="sBrainPick"><option value="">Automatic: the best brain for this computer</option></select></label>
-        <div class="row"><button type="button" class="ghost" id="sBrainUse">Use this brain</button><button type="button" class="ghost" id="sLocalPull"><i class="gi gi-download" aria-hidden="true"></i>Download</button><span class="muted small" id="sLocalPullMsg"></span></div>
+        <label class="bp-smart"><span class="bp-sw"><input type="checkbox" id="sBrainSmart" checked><i></i></span><span><b>Smart choice</b> <span class="muted small" id="sBrainSmartWhy">Uses a brain already on this computer first, the best one that fits.</span></span></label>
+        <div class="bp-list" id="sBrainCards" role="list"></div>
+        <select id="sBrainPick" hidden aria-hidden="true"><option value="">Automatic</option></select>
+        <div class="row"><button type="button" class="ghost" id="sBrainUse" hidden>Use this brain</button><button type="button" class="ghost" id="sLocalPull" hidden>Download</button><span class="muted small" id="sLocalPullMsg"></span></div>
+        <div class="bp-online" id="sBrainOnline"></div>
         <p class="muted small">Runs on the built-in ZyeemZia engine, and also finds any compatible local AI server by itself. The bigger the computer (RTX graphics, RTX Spark or DGX Spark with 128 GB shared memory, and future hardware), the bigger the model used. Downloading needs a brain server and the admin PIN.</p>
         <label>Other local AI address (optional) <input id="sLocalUrl" placeholder="for example http://192.168.1.20:1234/v1"></label></div>
       <details class="adv"><summary>Optional: more AI brains with your own keys, or any service by its link</summary>
@@ -442,9 +445,9 @@
 <script src="bg3d.js?v=1144df256a" data-mode="net"></script>
 <script src="progress.js?v=6936aec743"></script>
 <script src="dropzone.js?v=3b1c4c94fa"></script>
-<script src="seed.js?v=2c92d1e782"></script>
+<script src="seed.js?v=e72ed2ddf3"></script>
 <script src="demo-backend.js?v=85d80c7e87"></script>
-<script src="app.js?v=0ea7616b0c"></script>
+<script src="app.js?v=8ba24eeff1"></script>
 <script src="panels.js?v=3d5a72efba"></script>
 <script src="studio.js?v=412714961b"></script>
 <script src="writing.js?v=6a93170334"></script>

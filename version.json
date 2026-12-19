@@ -1,15 +1,15 @@
 {
- "version": "3.0.6",
- "notes": "ZBZAI 3.0.6: the moving 3D background can now be set in Settings > Appearance (style, speed and three gentle strengths: Soft, Normal, Bright); a progress card shows the percentage, size and time left for a brain download, large files and teaching several files, and can be dragged anywhere; and the Coworkers page is easier to read. Everything you taught is kept.",
+ "version": "3.0.7",
+ "notes": "ZBZAI 3.0.7: the brain picker in Settings is now a clear list of cards: each brain shows whether it is trained, already on this computer, in use or too big, with Use, Download, Update and Delete buttons; a Smart choice switch lets the app pick the best brain already on this computer by itself; and the online brains are listed beside them. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "3b028d921a814507fdcfa81ebdd2b23113f21617e8fdb19782421942926fce2d",
- "size_zbzai": 2295704,
+ "sha256_zbzai": "fe8c9407d3bd45f77ff15bad69049eb2251102ac3ed982f6dfdf48f620248c6e",
+ "size_zbzai": 2304069,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "0a37ad94c29cd81e66b05929c6ef743651e41f2390505fb671b062bd2fa407cf",
+ "sha256_zbzai_portable": "837a4726a5abed5b461b534d23a722db63c79212228628d877398b9bc3bf95ed",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "bc7a4161fc0e3433517e51fc6cf58c3170949b66c89fec6821cf0c43823517bd",
- "size": 2295974,
+ "sha256": "83c59d1dca63b32e246366190287b78042e5f8119b9e15522032b5a0fa099ecf",
+ "size": 2304339,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "f9f422d6fbd40c14bfdd799d25dcfc8f63c06517898e02f32870a65b42dadec1",
+ "sha256_portable": "a2d90f7e8f910e3cbe156dbf7af375b0655675f52095ac3af7911f636ae2e901",
  "copyright": "Copyright © ZyeemZia"
 }
