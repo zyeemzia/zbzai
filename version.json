@@ -1,15 +1,15 @@
 {
- "version": "3.0.7",
- "notes": "ZBZAI 3.0.7: the brain picker in Settings is now a clear list of cards: each brain shows whether it is trained, already on this computer, in use or too big, with Use, Download, Update and Delete buttons; a Smart choice switch lets the app pick the best brain already on this computer by itself; and the online brains are listed beside them. Everything you taught is kept.",
+ "version": "3.0.8",
+ "notes": "ZBZAI 3.0.8: fixes a freeze: making a backup could hold up the whole app, so questions got no answer until it was restarted. Backups now run alongside everything else, and if anything ever holds the app up, it notes exactly where. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "fe8c9407d3bd45f77ff15bad69049eb2251102ac3ed982f6dfdf48f620248c6e",
- "size_zbzai": 2304069,
+ "sha256_zbzai": "fcdc515fcea28c05da952e3b72eb40e2878b2d50047a5e958179b782f5f4ccc1",
+ "size_zbzai": 2310062,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "837a4726a5abed5b461b534d23a722db63c79212228628d877398b9bc3bf95ed",
+ "sha256_zbzai_portable": "12269b653aa283ed6860828936a625d3a17bc7b9ce184c3271d6a53c148725c4",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "83c59d1dca63b32e246366190287b78042e5f8119b9e15522032b5a0fa099ecf",
- "size": 2304339,
+ "sha256": "25e7e0a5f0aed966bed672a405bda8562f2eab0a3ee405a2382e4a7a735041c2",
+ "size": 2310332,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "a2d90f7e8f910e3cbe156dbf7af375b0655675f52095ac3af7911f636ae2e901",
+ "sha256_portable": "03d13ae82c31b2f36bc27bdf390cfea5d78186ec4d5cb323b3aa54df7f3086d2",
  "copyright": "Copyright © ZyeemZia"
 }
