@@ -1,15 +1,15 @@
 {
- "version": "3.0.8",
- "notes": "ZBZAI 3.0.8: fixes a freeze: making a backup could hold up the whole app, so questions got no answer until it was restarted. Backups now run alongside everything else, and if anything ever holds the app up, it notes exactly where. Everything you taught is kept.",
+ "version": "3.0.9",
+ "notes": "ZBZAI 3.0.9: answers are more exact and quicker. Sums, percentages, the date and the time are now answered at once and exactly. Word problems are worked out in short steps you can follow, long silent thinking is cut short, letters use today's date and leave clear blanks instead of inventing names, and it says plainly when it is not sure. The trained brain is now always found, and two apps on one computer no longer share a brain by mistake. When the app is quiet for a few minutes its brain rests and frees the graphics card. The offline-only setting now never uses an online brain, even while the offline one is starting. Everything you taught is kept.",
  "zip_zbzai": "https://zbzai.zyeemzia.com/download/ZBZAI-Update.zip",
- "sha256_zbzai": "fcdc515fcea28c05da952e3b72eb40e2878b2d50047a5e958179b782f5f4ccc1",
- "size_zbzai": 2310062,
+ "sha256_zbzai": "8b3f8675002218eccf164736ae42bb8c6c2e0cd991219a8aef2a5e8a044b0dbf",
+ "size_zbzai": 2332532,
  "zip_zbzai_portable": "https://zbzai.zyeemzia.com/download/ZBZAI-Engine.zip",
- "sha256_zbzai_portable": "12269b653aa283ed6860828936a625d3a17bc7b9ce184c3271d6a53c148725c4",
+ "sha256_zbzai_portable": "ac4ce2ad62fe6040e1bd70740c54562ab9963608f7eee4e0d118cb12e87f7b4c",
  "zip": "https://zbzai.zyeemzia.com/download/ZAI-Update.zip",
- "sha256": "25e7e0a5f0aed966bed672a405bda8562f2eab0a3ee405a2382e4a7a735041c2",
- "size": 2310332,
+ "sha256": "85f4d21c3de614b13fbe2635d9964df585d4891dcd359ab33f1e17244b045f01",
+ "size": 2332802,
  "zip_portable": "https://zbzai.zyeemzia.com/download/ZAI-Portable-Update.zip",
- "sha256_portable": "03d13ae82c31b2f36bc27bdf390cfea5d78186ec4d5cb323b3aa54df7f3086d2",
+ "sha256_portable": "1feda8546b4b6566611db3fd89cf529ddbf813cc44da915ad1c537624e9a1fde",
  "copyright": "Copyright © ZyeemZia"
 }
